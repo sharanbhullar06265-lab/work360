@@ -742,10 +742,16 @@ export default function App({ initialPath }: { initialPath?: string }) {
         } catch {}
         window.history.pushState(null, "", path);
         setCurrentPath(path);
-        window.scrollTo(0, 0);
-        try {
-          (window as any).__ltLenis?.scrollTo?.(0, { immediate: true, force: true });
-        } catch {}
+        const toTop = () => {
+          window.scrollTo(0, 0);
+          try {
+            (window as any).__ltLenis?.scrollTo?.(0, { immediate: true, force: true });
+          } catch {}
+        };
+        toTop();
+        requestAnimationFrame(() => requestAnimationFrame(toTop));
+        window.setTimeout(toTop, 150);
+        window.setTimeout(toTop, 400);
         return;
       }
 
