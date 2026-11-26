@@ -205,7 +205,7 @@ useEffect(()=>{const A=acc.current;if(!A)return;A.querySelectorAll(".rwsv-pc").f
 .rwsv.is-ph .rwsv-head{grid-template-columns:1fr;gap:24px;margin-bottom:36px} .rwsv.is-ph .rwsv-hr{justify-self:stretch;max-width:none} .rwsv.is-ph .rwsv-hr p{font-size:16px}
 .rwsv.is-ph .rwsv-sp{min-height:68px;column-gap:12px;padding:0 12px 0 14px} .rwsv.is-ph .rwsv-vt{font-size:25px} .rwsv.is-ph .rwsv-num{min-width:36px;height:24px;font-size:12px;padding:0 7px} .rwsv.is-ph .rwsv-plus{width:36px;height:36px}
 .rwsv.is-ph .rwsv-pin{grid-template-columns:1fr;gap:18px;padding:2px 12px 18px} .rwsv.is-ph .rwsv-stage{height:300px}
-.rwsv.is-ph .rwsv-body{font-size:15.5px} .rwsv.is-ph .rwsv-inc li{font-size:14.5px} .rwsv.is-ph .rwsv-stat{padding:8px 11px} .rwsv.is-ph .rwsv-foot .rw-btn{width:100%}
+.rwsv.is-ph .rwsv-body{font-size:15.5px} .rwsv.is-ph .rwsv-inc li{font-size:14.5px} .rwsv.is-ph .rwsv-foot{padding-top:0;row-gap:10px;margin-top:-8px} .rwsv.is-ph .rwsv-foot>.rwsv-more{display:none} .rwsv.is-ph .rwsv-stat{padding:8px 11px} .rwsv.is-ph .rwsv-foot .rw-btn{width:100%}
 .rwsv.is-ph .rwsv-rail{gap:14px} .rwsv.is-ph .rwsv-seg i{width:16px} .rwsv.is-ph .rwsv-seg i.is-on{width:32px}
 /* ================= mini UIs ================= */
 .rwsv-ui{position:absolute;inset:0;display:flex;flex-direction:column;gap:12px;padding:20px;color:var(--rw-ink);font-size:12px}
