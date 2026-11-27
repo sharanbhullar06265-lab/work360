@@ -431,6 +431,12 @@ export default function WestRoadFarmCaseStudy() {
             Shared with permission from West Road Farm. Written by Sharanpreet Singh, founder of Work360Agency.
           </p>
 
+          <p className="rwart-note">
+            <a href="https://techbehemoths.com/company/work360agency" target="_blank" rel="noopener" data-techbehemoths-verification>
+              <img src="https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg" alt="TechBehemoths Verification" width="130" height="40" loading="lazy" />
+            </a>
+          </p>
+
           <div className="rwart-cta-wrap">
             <a href="/#free-audit" className="rw-btn rw-solid rwart-btn">
               <span className="rw-face">
