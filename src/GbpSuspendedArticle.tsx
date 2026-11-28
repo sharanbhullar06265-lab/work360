@@ -557,6 +557,15 @@ export default function GbpSuspendedArticle() {
                   Google Business Profile setup and management
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/pulse/google-business-profile-suspended-australia-what-do-before-singh-ihonc"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  On LinkedIn: what to check before you appeal a suspended profile
+                </a>
+              </li>
             </ul>
           </div>
         </div>
