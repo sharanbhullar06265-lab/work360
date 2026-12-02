@@ -174,7 +174,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-11-25",
+    lastmod: "2026-11-29",
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -203,7 +203,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/google-business-profile`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-11-25",
+    lastmod: "2026-11-29",
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -375,7 +375,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/blog/instagram-reels-small-business`,
     ogImage: "https://framerusercontent.com/images/87wKn5rFSjsCMUA9My0OUYJ4dM.webp?width=1900&height=1200",
     ogType: "article",
-    lastmod: reelsDate,
+    lastmod: "2026-11-29",
     jsonLd: [
       makeBlogPostingJsonLd({
         headline: "Reels that sell: the 3-second rule for small businesses",
@@ -449,7 +449,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/blog/google-business-profile-suspended`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "article",
-    lastmod: "2026-11-22",
+    lastmod: "2026-11-29",
     jsonLd: [
       makeBlogPostingJsonLd({
         headline: "Google Business Profile Suspended? How to Get It Back",
