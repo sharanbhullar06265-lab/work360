@@ -178,7 +178,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     jsonLd: [
       {
         "@context": "https://schema.org",
-        "@type": "ProfessionalService",
+        "@type": "Organization",
         name: "Work360Agency",
         url: SITE_ORIGIN,
         logo: LOGO_URL,
@@ -213,7 +213,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
           "Get found on Google Maps. Google Business Profile setup for A$299 and monthly management for A$199. No lock-in. For small businesses in Perth and across Australia.",
         url: `${SITE_ORIGIN}/google-business-profile`,
         provider: {
-          "@type": "ProfessionalService",
+          "@type": "Organization",
           name: "Work360Agency",
           url: SITE_ORIGIN,
         },
@@ -260,7 +260,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
           "Local SEO for small businesses in Perth and across Australia. Website fixes, keyword map, Google profile updates and trusted links. From $900 a month, no lock-in.",
         url: `${SITE_ORIGIN}/local-seo`,
         provider: {
-          "@type": "ProfessionalService",
+          "@type": "Organization",
           name: "Work360Agency",
           url: SITE_ORIGIN,
         },
@@ -304,7 +304,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
           "Instagram, Facebook and LinkedIn management for small businesses in Perth and across Australia. 8 posts and 4 Reels a month. From $900 a month, no lock-in.",
         url: `${SITE_ORIGIN}/social-media-management`,
         provider: {
-          "@type": "ProfessionalService",
+          "@type": "Organization",
           name: "Work360Agency",
           url: SITE_ORIGIN,
         },
