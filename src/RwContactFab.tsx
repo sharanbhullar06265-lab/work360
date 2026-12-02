@@ -1,13 +1,15 @@
 import React, { useEffect, useRef, useState } from "react";
 
 // Floating "Message us" button (bottom right, every page).
-// Opens 2 choices: Facebook Messenger (first, more used in Australia) and WhatsApp.
-// Also sends GA4 events: messenger_click, whatsapp_click, audit_click.
+// Opens 4 choices: Facebook Messenger (first, more used in Australia), WhatsApp, Email and Instagram.
+// Also sends GA4 events: messenger_click, whatsapp_click, email_click, instagram_click, audit_click.
 
 const MESSENGER_URL = "https://m.me/61594351830779";
 const WHATSAPP_URL =
   "https://wa.me/918872717771?text=" +
   encodeURIComponent("Hi Work360Agency, I'd like a free audit for my business.");
+const EMAIL_URL = "mailto:hello@work360agency.com?subject=" + encodeURIComponent("Free audit for my business");
+const INSTAGRAM_URL = "https://ig.me/m/work360agency";
 
 // Send the event first, then open the app (iPhone can stop the page before the event is sent).
 function trackThenGo(e: React.MouseEvent<HTMLAnchorElement>, name: string, url: string) {
@@ -66,6 +68,31 @@ const WhatsAppIcon = () => (
   <svg viewBox="0 0 24 24" aria-hidden="true">
     <path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z" />
     <path fill="#fff" d="M16.9 14.3c-.3-.1-1.6-.8-1.8-.9-.3-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.6.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3Z" />
+  </svg>
+);
+
+const EmailIcon = () => (
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <rect x="2" y="4.5" width="20" height="15" rx="3" fill="#EA4335" />
+    <path fill="none" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" d="m5.5 8.5 6.5 4.8 6.5-4.8" />
+  </svg>
+);
+
+const InstagramIcon = () => (
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <defs>
+      <radialGradient id="rwfab-ig" cx="30%" cy="107%" r="150%">
+        <stop offset="0%" stopColor="#FDF497" />
+        <stop offset="10%" stopColor="#FDF497" />
+        <stop offset="50%" stopColor="#FD5949" />
+        <stop offset="68%" stopColor="#D6249F" />
+        <stop offset="100%" stopColor="#285AEB" />
+      </radialGradient>
+    </defs>
+    <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#rwfab-ig)" />
+    <rect x="6" y="6" width="12" height="12" rx="3.6" fill="none" stroke="#fff" strokeWidth="1.7" />
+    <circle cx="12" cy="12" r="2.9" fill="none" stroke="#fff" strokeWidth="1.7" />
+    <circle cx="15.6" cy="8.4" r="0.95" fill="#fff" />
   </svg>
 );
 
@@ -136,6 +163,32 @@ export default function RwContactFab() {
             <span>
               WhatsApp
               <small>Free to message</small>
+            </span>
+          </a>
+          <a
+            className="rwfab-opt"
+            role="menuitem"
+            href={EMAIL_URL}
+            onClick={(e) => trackThenGo(e, "email_click", EMAIL_URL)}
+          >
+            <EmailIcon />
+            <span>
+              Email
+              <small>hello@work360agency.com</small>
+            </span>
+          </a>
+          <a
+            className="rwfab-opt"
+            role="menuitem"
+            href={INSTAGRAM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(e) => trackThenGo(e, "instagram_click", INSTAGRAM_URL)}
+          >
+            <InstagramIcon />
+            <span>
+              Instagram
+              <small>Send us a DM</small>
             </span>
           </a>
         </div>
