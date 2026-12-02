@@ -168,9 +168,9 @@ const fbAdsDate = getPostIsoDate("facebook-ads-small-business");
 export const ROUTE_META: Record<string, RouteMeta> = {
   "/": {
     path: "/",
-    title: "Digital Marketing Agency for Perth & Australia | Work360Agency",
+    title: "Digital Marketing Agency, Perth & Australia | Work360Agency",
     description:
-      "Digital marketing for small businesses in Perth and across Australia. Google profile, local SEO, social media and ads, with plain monthly reports and no lock-in.",
+      "Digital marketing for small businesses in Perth and across Australia. Google profile, local SEO, social media and ads, plain monthly reports and no lock-in.",
     canonical: `${SITE_ORIGIN}/`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
@@ -184,7 +184,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         logo: LOGO_URL,
         image: LOGO_URL,
         description:
-          "Digital marketing for small businesses in Perth and across Australia. Google profile, local SEO, social media and ads, with plain monthly reports and no lock-in.",
+          "Digital marketing for small businesses in Perth and across Australia. Google profile, local SEO, social media and ads, plain monthly reports and no lock-in.",
         areaServed: ["Perth, Western Australia", "Australia"],
         sameAs: [
           "https://www.instagram.com/work360agency",
