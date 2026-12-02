@@ -272,6 +272,11 @@ export default function InstagramReelsArticle() {
             <p className="rwart-toc-label">In this article</p>
             <ul>
               <li>
+                <a href="#how-do-i-use-instagram-reels-for-my-business">
+                  How do I use Instagram Reels for my business?
+                </a>
+              </li>
+              <li>
                 <a href="#what-should-the-first-3-seconds-of-a-reel-show">
                   What should the first 3 seconds of a Reel show?
                 </a>
@@ -316,6 +321,12 @@ export default function InstagramReelsArticle() {
 
           <p>
             You don't need a studio or a big budget for this. A phone, good light and a clear first line will do most of the work.
+          </p>
+
+          <h2 id="how-do-i-use-instagram-reels-for-my-business">How do I use Instagram Reels for my business?</h2>
+
+          <p>
+            Post short vertical videos, 20 to 45 seconds long, that show your real business. Put a clear hook on screen in the first 3 seconds, share one idea per Reel, and end with one simple action, like sending you a message. Then post on a schedule you can keep, such as three Reels a week.
           </p>
 
           <h2 id="what-should-the-first-3-seconds-of-a-reel-show">What should the first 3 seconds of a Reel show?</h2>
