@@ -332,7 +332,7 @@ export default function GoogleBusinessProfilePage() {
             <li><strong>You see exactly what we did.</strong> Every month you get a list of the work done and a plain report with views, calls, directions and website clicks. Not just likes.</li>
             <li><strong>You deal with the person doing the work.</strong> Sharanpreet, the founder, does your work himself.</li>
             <li><strong>No fake promises.</strong> Nobody can guarantee first place on Google, so we never will.</li>
-            <li><strong>Real reviews only.</strong> We never buy reviews or offer discounts for reviews. It is against the law in Australia.</li>
+            <li><strong>Real reviews only.</strong> We never buy, fake or reward reviews. Google doesn't allow it, and we follow Australian consumer law.</li>
             <li>Prices are in Australian dollars.</li>
           </ul>
 
