@@ -73,8 +73,8 @@ const WhatsAppIcon = () => (
 
 const EmailIcon = () => (
   <svg viewBox="0 0 24 24" aria-hidden="true">
-    <rect x="2" y="4.5" width="20" height="15" rx="3" fill="#EA4335" />
-    <path fill="none" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" d="m5.5 8.5 6.5 4.8 6.5-4.8" />
+    <rect x="2" y="4.5" width="20" height="15" rx="3" fill="#D4FF3A" />
+    <path fill="none" stroke="#08090A" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" d="m5.5 8.5 6.5 4.8 6.5-4.8" />
   </svg>
 );
 
