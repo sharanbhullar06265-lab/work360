@@ -440,6 +440,31 @@ export default function InstagramReelsArticle() {
             Yes. Your audience is the people near you, so you don't need millions of views. A few hundred views from locals can bring real customers through the door.
           </p>
 
+          <p>
+            <strong className="rwart-faq-q">Can a business account use any song in a Reel?</strong>
+            No. Business accounts can't use most popular songs. Use a track from Meta's Sound Collection, your own original audio, like your voice or the sounds of your shop, or music you have a licence for.
+          </p>
+
+          <p>
+            <strong className="rwart-faq-q">What size should a Reel be?</strong>
+            Film it upright, in 9:16. The best size is 1080 x 1920 pixels. Keep your text away from the top, the bottom and the right edge, so buttons and captions don't cover it.
+          </p>
+
+          <p>
+            <strong className="rwart-faq-q">How many hashtags should I use on a Reel?</strong>
+            3 to 5 is enough. Pick ones that match the Reel and your area, like your suburb or city. A clear hook will do more for you than extra hashtags.
+          </p>
+
+          <p>
+            <strong className="rwart-faq-q">What is the difference between a Reel and a Story?</strong>
+            A Story disappears after 24 hours and is mostly seen by people who already follow you. A Reel stays on your profile and can be shown to people who don't follow you yet.
+          </p>
+
+          <p>
+            <strong className="rwart-faq-q">Can I boost a Reel?</strong>
+            Yes. Boosting shows your Reel to more people in your area. Songs from Instagram's music library are not allowed in boosted Reels, so use original audio or a track from Meta's Sound Collection. Before you spend money, read <a href="/blog/facebook-ads-small-business">how to check if your Facebook ads make a profit</a>.
+          </p>
+
           <hr className="rwart-hr" />
 
           <p className="rwart-author">
