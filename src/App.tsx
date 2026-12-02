@@ -199,7 +199,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     path: "/google-business-profile",
     title: "Google Business Profile Agency Australia | Work360Agency",
     description:
-      "Get found on Google Maps. Google Business Profile setup for A$299 and monthly management for A$199. No lock-in. For small businesses in Perth and across Australia.",
+      "Get found on Google Maps. Google Business Profile setup A$299, monthly management A$199, no lock-in. For small businesses in Perth and across Australia.",
     canonical: `${SITE_ORIGIN}/google-business-profile`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
@@ -246,11 +246,11 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     path: "/local-seo",
     title: "Local SEO for Perth and Australian Small Businesses | Work360Agency",
     description:
-      "Local SEO for small businesses in Perth and across Australia. Website fixes, keyword map, Google profile updates and trusted links. From $900 a month, no lock-in.",
+      "Local SEO for small businesses in Perth and across Australia. Website fixes, keyword map, Google profile updates, trusted links. From $900/month, no lock-in.",
     canonical: `${SITE_ORIGIN}/local-seo`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-11-25",
+    lastmod: "2026-11-29",
     jsonLd: [
       {
         "@context": "https://schema.org",
