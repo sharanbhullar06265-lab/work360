@@ -190,6 +190,9 @@ export const ROUTE_META: Record<string, RouteMeta> = {
           "https://www.instagram.com/work360agency",
           "https://www.facebook.com/work360agency",
           "https://www.linkedin.com/company/work360agency",
+          "https://www.trustpilot.com/review/work360agency.com",
+          "https://techbehemoths.com/company/work360agency",
+          "https://www.sortlist.com/agency/work360agency",
         ],
       },
       makeFaqPageJsonLd(HOME_FAQ_ITEMS),
@@ -209,6 +212,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         "@context": "https://schema.org",
         "@type": "Service",
         name: "Google Business Profile Setup and Management in Australia",
+        serviceType: "Google Business Profile Management",
         description:
           "Get found on Google Maps. Google Business Profile setup for A$299 and monthly management for A$199. No lock-in. For small businesses in Perth and across Australia.",
         url: `${SITE_ORIGIN}/google-business-profile`,
@@ -237,6 +241,14 @@ export const ROUTE_META: Record<string, RouteMeta> = {
               unitText: "MONTH",
             },
           },
+        ],
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_ORIGIN}/` },
+          { "@type": "ListItem", position: 2, name: "Google Business Profile", item: `${SITE_ORIGIN}/google-business-profile` },
         ],
       },
       makeFaqPageJsonLd(GBP_FAQ_ITEMS),
