@@ -16,7 +16,7 @@ export const SITE_CONFIG = {
   timezone: "Australia/Perth",
   rating: "",
   reviewsCount: "",
-  socials: "Instagram:https://www.instagram.com/work360agency,Facebook:https://www.facebook.com/work360agency,LinkedIn:https://www.linkedin.com/company/work360agency",
+  socials: "Instagram:https://www.instagram.com/work360agency,Facebook:https://www.facebook.com/work360agency,LinkedIn:https://www.linkedin.com/company/work360agency,Trustpilot:https://www.trustpilot.com/review/work360agency.com",
   announcement: "Now taking new clients",
   brandsGrown: "",
 };
