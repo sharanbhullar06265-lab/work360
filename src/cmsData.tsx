@@ -780,7 +780,7 @@ export const CMS_ROWS: CmsRowData[] = [
     "f8": "Australia/Perth",
     "f9": "",
     "f10": "",
-    "f11": "Instagram:https://www.instagram.com/work360agency,Facebook:https://www.facebook.com/work360agency,LinkedIn:https://www.linkedin.com/company/work360agency",
+    "f11": "Instagram:https://www.instagram.com/work360agency,Facebook:https://www.facebook.com/work360agency,LinkedIn:https://www.linkedin.com/company/work360agency,Trustpilot:https://www.trustpilot.com/review/work360agency.com",
     "f12": "Now taking new clients",
     "f13": "",
     "f14": "",
