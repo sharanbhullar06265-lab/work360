@@ -227,7 +227,7 @@ export default function GoogleBusinessProfilePage() {
         <div className="rwart-body">
           <h2 id="who-is-this-for">Who is this for?</h2>
           <p>
-            Small businesses that want more local customers from Google Maps: farm stalls, cafes, bakeries, home food businesses, salons and tradies. We work with businesses in Perth and across Australia.
+            Small businesses that want more local customers from Google Maps: farm stalls, cafes, bakeries, home food businesses, salons and tradies. We work with businesses in Perth and across Australia. Google Business Profile used to be called Google My Business, so you may still see that name.
           </p>
           <p>
             Need a Google Business Profile expert in Perth or anywhere in WA? We work remotely with businesses across Perth and Western Australia, and we can help businesses anywhere in Australia, including Brisbane, Adelaide and the Gold Coast.

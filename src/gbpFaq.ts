@@ -2,6 +2,11 @@
 // Used by the page itself and by the FAQPage JSON-LD in App.tsx, so both always match.
 export const GBP_FAQ_ITEMS: Array<{ question: string; answer: string }> = [
   {
+    question: "What is a Google Business Profile?",
+    answer:
+      "It's your free business listing on Google Search and Google Maps. It shows your name, hours, phone number, photos and reviews. It used to be called Google My Business.",
+  },
+  {
     question: "Can you guarantee first place on Google Maps?",
     answer:
       "No. Nobody can promise that honestly. Google ranks map results by relevance, distance and how well known a business is. We work on the parts you can change.",
