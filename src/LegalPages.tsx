@@ -305,13 +305,13 @@ export function PrivacyPolicyPage() {
           <h2>Your choices</h2>
           <p>
             You can ask us to see, correct or delete your information, or to stop using it, at any time. Email us at{" "}
-            <a href="mailto:work360agency@gmail.com">work360agency@gmail.com</a>. We aim to reply within 2 working days and to complete your request within 30 days.
+            <a href="mailto:hello@work360agency.com">hello@work360agency.com</a>. We aim to reply within 2 working days and to complete your request within 30 days.
           </p>
 
           <h2>Australian clients</h2>
           <p>
             We serve clients in Australia. We aim to handle personal information in line with the Australian Privacy Principles, as well as India&apos;s Digital Personal Data Protection Act. If you have a privacy concern, email us first at{" "}
-            <a href="mailto:work360agency@gmail.com">work360agency@gmail.com</a>. If you are not happy with our answer, you can contact the Office of the Australian Information Commissioner (oaic.gov.au).
+            <a href="mailto:hello@work360agency.com">hello@work360agency.com</a>. If you are not happy with our answer, you can contact the Office of the Australian Information Commissioner (oaic.gov.au).
           </p>
 
           <h2>Your rights</h2>
@@ -324,7 +324,7 @@ export function PrivacyPolicyPage() {
           </ul>
           <p>
             We handle these requests in line with the law that applies, including India's Digital Personal Data Protection Act, 2023. Email{" "}
-            <a href="mailto:work360agency@gmail.com">work360agency@gmail.com</a>{" "}
+            <a href="mailto:hello@work360agency.com">hello@work360agency.com</a>{" "}
             and we aim to reply within 2 working days and to complete your request within 30 days.
           </p>
 
@@ -335,7 +335,7 @@ export function PrivacyPolicyPage() {
             Work360 support
             <br />
             Email:{" "}
-            <a href="mailto:work360agency@gmail.com">work360agency@gmail.com</a>
+            <a href="mailto:hello@work360agency.com">hello@work360agency.com</a>
           </p>
 
           <h2>Changes to this page</h2>
@@ -405,7 +405,7 @@ export function TermsConditionsPage() {
           <h2>Cancellation</h2>
           <p>
             Services run month to month. To stop, email{" "}
-            <a href="mailto:work360agency@gmail.com">work360agency@gmail.com</a>{" "}
+            <a href="mailto:hello@work360agency.com">hello@work360agency.com</a>{" "}
             at least 30 days before. We finish the work already paid for, and then the service ends.
           </p>
 
@@ -438,7 +438,7 @@ export function TermsConditionsPage() {
 
           <h2>Support and complaints</h2>
           <p>
-            Email <a href="mailto:work360agency@gmail.com">work360agency@gmail.com</a>. We aim to reply within 2 working days and to resolve complaints within 7 working days.
+            Email <a href="mailto:hello@work360agency.com">hello@work360agency.com</a>. We aim to reply within 2 working days and to resolve complaints within 7 working days.
           </p>
 
           <h2>Who we are</h2>
@@ -519,7 +519,7 @@ export function RefundPolicyPage() {
 
           <h2>How to ask for a refund</h2>
           <p>
-            Email <a href="mailto:work360agency@gmail.com">work360agency@gmail.com</a> with your name, business name and invoice number. We aim to reply within 2 working days. If a refund is approved, we send it back to the same payment method within 7 to 14 working days.
+            Email <a href="mailto:hello@work360agency.com">hello@work360agency.com</a> with your name, business name and invoice number. We aim to reply within 2 working days. If a refund is approved, we send it back to the same payment method within 7 to 14 working days.
           </p>
 
           <h2>Your rights under Australian law</h2>
