@@ -1133,7 +1133,7 @@ export default function App({ initialPath }: { initialPath?: string }) {
             featuredChip="Most picked"
             heading="Simple monthly|*retainers*."
             monthly="Monthly"
-            note="Prices in AUD, no GST added · No long contracts · 30 days notice · ad spend paid to the platforms directly · Google profile care only: A$199/month"
+            note="Prices in AUD, no GST added · No long contracts · 30 days notice · ad spend paid to the platforms directly · Google profile only: A$299 setup, then A$199/month"
             perMonth="/mo"
             quarterly="Quarterly"
             saveTag="−10%"

@@ -320,7 +320,7 @@ export default function GbpSuspendedArticle() {
           </p>
 
           <p>
-            Take a breath. Many suspensions come from a rule problem on the profile that you can fix, but not every case ends well. The worst thing you can do right now is rush.
+            Take a breath. Many suspensions come from a rule problem on the profile that you can fix, but not every case ends well. The worst thing you can do right now is rush. If you want help, we check the likely reason for free as part of our <a href="/google-business-profile">Google Business Profile management</a>.
           </p>
 
           <h2 id="is-my-profile-suspended-disabled-or-restricted">Is my profile suspended, disabled or restricted?</h2>

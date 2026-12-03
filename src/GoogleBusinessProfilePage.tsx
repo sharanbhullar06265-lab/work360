@@ -2,6 +2,21 @@ import React, { useEffect } from "react";
 import { GBP_FAQ_ITEMS } from "./gbpFaq";
 
 const GBP_CSS = `
+.rwart-fig {
+  margin: 24px 0 28px !important;
+}
+.rwart-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--rw-fog);
+}
+.rwart-fig figcaption {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--rw-mut);
+}
 .rwart {
   --rw-bone: #EEEEE8;
   --rw-ink: #0D0E10;
@@ -231,6 +246,18 @@ export default function GoogleBusinessProfilePage() {
           </p>
           <p>
             Need a Google Business Profile expert in Perth or anywhere in WA? We work remotely with businesses across Perth and Western Australia, and we can help businesses anywhere in Australia, including Brisbane, Adelaide and the Gold Coast.
+          </p>
+
+          <h2 id="does-it-work-for-a-real-business">Does it work for a real business?</h2>
+          <p>
+            West Road Farm is a family farm stall in the Swan Valley, Perth. We set up and look after their Google Business Profile. Their profile views went from 49 in June 2026 to 1,653 in September 2026.
+          </p>
+          <figure className="rwart-fig">
+            <img src="/assets/case-wrf/gbp-views-sep-2026.webp" alt="Google Business Profile report for September 2026 showing 1,653 profile views and 267 searches" loading="lazy" decoding="async" />
+            <figcaption>West Road Farm, September 2026: 1,653 profile views and 267 searches.</figcaption>
+          </figure>
+          <p>
+            Results depend on the business and the season, so we can't promise the same numbers for you. <a href="/case-studies/west-road-farm">Read the full West Road Farm case study</a>.
           </p>
 
           <h2 id="what-does-it-include">What does Google Business Profile management include?</h2>
