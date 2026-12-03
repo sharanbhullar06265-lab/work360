@@ -248,18 +248,6 @@ export default function GoogleBusinessProfilePage() {
             Need a Google Business Profile expert in Perth or anywhere in WA? We work remotely with businesses across Perth and Western Australia, and we can help businesses anywhere in Australia, including Brisbane, Adelaide and the Gold Coast.
           </p>
 
-          <h2 id="does-it-work-for-a-real-business">Does it work for a real business?</h2>
-          <p>
-            West Road Farm is a family farm stall in the Swan Valley, Perth. We set up and look after their Google Business Profile. Their profile views went from 49 in June 2026 to 1,653 in September 2026.
-          </p>
-          <figure className="rwart-fig">
-            <img src="/assets/case-wrf/gbp-views-sep-2026.webp" alt="Google Business Profile report for September 2026 showing 1,653 profile views and 267 searches" loading="lazy" decoding="async" />
-            <figcaption>West Road Farm, September 2026: 1,653 profile views and 267 searches.</figcaption>
-          </figure>
-          <p>
-            Results depend on the business and the season, so we can't promise the same numbers for you. <a href="/case-studies/west-road-farm">Read the full West Road Farm case study</a>.
-          </p>
-
           <h2 id="what-does-it-include">What does Google Business Profile management include?</h2>
           <ul>
             <li><strong>Setup and verification help:</strong> we set up or fix your profile and help you through Google's verification steps.</li>
@@ -349,7 +337,14 @@ export default function GoogleBusinessProfilePage() {
             We look after the Google Business Profile for West Road Farm, a farm stall in Western Australia. In September 2026, our first full month of work, 1,653 people viewed the profile and there were 98 profile interactions (calls, directions, website clicks and messages).
           </p>
           <p>
-            Profile views are not the same as sales, but they show more people are finding the business.
+            Their profile views went from 49 in June 2026 to 1,653 in September 2026.
+          </p>
+          <figure className="rwart-fig">
+            <img src="/assets/case-wrf/gbp-views-sep-2026.webp" alt="Google Business Profile report for September 2026 showing 1,653 profile views and 267 searches" loading="lazy" decoding="async" />
+            <figcaption>West Road Farm, September 2026: 1,653 profile views and 267 searches.</figcaption>
+          </figure>
+          <p>
+            Profile views are not the same as sales, but they show more people are finding the business. Results depend on the business and the season, so we can't promise the same numbers for you. <a href="/case-studies/west-road-farm">Read the full West Road Farm case study</a>.
           </p>
 
           <h2 id="our-promises">Our promises to you</h2>
@@ -357,7 +352,8 @@ export default function GoogleBusinessProfilePage() {
             <li><strong>You own your profile. Always.</strong> You stay the owner. We are added as a Manager, never the owner.</li>
             <li><strong>Leaving is easy.</strong> Cancel with 30 days notice. No lock-in and no auto-renew traps. When you leave, we remove ourselves from your profile and you keep everything.</li>
             <li><strong>You see exactly what we did.</strong> Every month you get a list of the work done and a plain report with views, calls, directions and website clicks. Not just likes.</li>
-            <li><strong>You deal with the person doing the work.</strong> Sharanpreet, the founder, does your work himself.</li>
+            <li><strong>You deal with the person doing the work.</strong> Sharanpreet Singh, the founder, does your work himself. No call centre and no account managers. <a href="https://www.linkedin.com/in/sharanpreet-singh-069378440/" target="_blank" rel="noopener noreferrer">See his LinkedIn</a>.</li>
+            <li><strong>Fair prices.</strong> We are founder-led and work remotely, so there is no office to pay for. You pay for the work.</li>
             <li><strong>No fake promises.</strong> Nobody can guarantee first place on Google, so we never will.</li>
             <li><strong>Real reviews only.</strong> We never buy, fake or reward reviews. Google doesn't allow it, and we follow Australian consumer law.</li>
             <li>Prices are in Australian dollars.</li>

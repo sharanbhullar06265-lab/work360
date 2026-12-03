@@ -49,4 +49,29 @@ export const GBP_FAQ_ITEMS: Array<{ question: string; answer: string }> = [
     answer:
       "We check the likely reason for free. If you want help with the appeal, it's A$199 one time. Monthly care clients get their first appeal free. We prepare the appeal and you send it to Google yourself. We can't promise Google will approve it.",
   },
+  {
+    question: "Do you only work with Perth businesses?",
+    answer:
+      "No. We work remotely with small businesses anywhere in Australia, by email or WhatsApp.",
+  },
+  {
+    question: "Can you remove fake or bad reviews?",
+    answer:
+      "We can't delete reviews, and nobody can promise Google will remove one. If a review breaks Google's rules, for example it's fake or from someone who was never a customer, we help you report it. For an honest bad review, we help you write a calm reply.",
+  },
+  {
+    question: "What's the difference between local SEO and a Google Business Profile?",
+    answer:
+      "Your Google Business Profile is what shows on Google Maps and in the map box. Local SEO is the work on your website and other sites that helps you show up in the normal results below the map. They work best together.",
+  },
+  {
+    question: "Can you help if I don't have a shopfront?",
+    answer:
+      "Yes. If you visit customers at their place, like tradies, cleaners or mobile services, you can set a service area and hide your home address. Google only allows this if you serve customers where they are.",
+  },
+  {
+    question: "Does my Google profile help me show up in ChatGPT and AI answers?",
+    answer:
+      "It can help. AI tools often use facts from Google, your website and reviews when they suggest local businesses. A complete profile with real reviews gives them better facts about you. Nobody can promise an AI tool will recommend you.",
+  },
 ];

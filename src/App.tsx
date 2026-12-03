@@ -174,7 +174,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-11-29",
+    lastmod: "2026-12-03",
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -200,13 +200,13 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   },
   "/google-business-profile": {
     path: "/google-business-profile",
-    title: "Google Business Profile Agency Australia | Work360Agency",
+    title: "Google Business Profile Management Australia | From A$199/mo",
     description:
       "Get found on Google Maps. Google Business Profile setup A$299, monthly management A$199, no lock-in. For small businesses in Perth and across Australia.",
     canonical: `${SITE_ORIGIN}/google-business-profile`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-11-29",
+    lastmod: "2026-12-03",
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -455,16 +455,16 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   },
   "/blog/google-business-profile-suspended": {
     path: "/blog/google-business-profile-suspended",
-    title: "Google Business Profile Suspended? How to Get It Back",
+    title: "Google Business Profile Suspended in Australia? Get It Back",
     description:
       "Google Business Profile suspended? Learn why it happens, what to check before you appeal, which Australian papers to send, and how to get it back safely.",
     canonical: `${SITE_ORIGIN}/blog/google-business-profile-suspended`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "article",
-    lastmod: "2026-11-29",
+    lastmod: "2026-12-03",
     jsonLd: [
       makeBlogPostingJsonLd({
-        headline: "Google Business Profile Suspended? How to Get It Back",
+        headline: "Google Business Profile Suspended in Australia? How to Get It Back",
         description:
           "Google Business Profile suspended? Learn why it happens, what to check before you appeal, which Australian papers to send, and how to get it back safely.",
         canonical: `${SITE_ORIGIN}/blog/google-business-profile-suspended`,
@@ -482,10 +482,10 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/case-studies/west-road-farm`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "article",
-    lastmod: "2026-11-25",
+    lastmod: "2026-12-03",
     jsonLd: [
       makeBlogPostingJsonLd({
-        headline: "West Road Farm: More Local People Discovering the Farm",
+        headline: "West Road Farm, Swan Valley: Google Profile Views from 49 to 1,653",
         description:
           "How a Swan Valley farm stall grew from 49 Google profile views in June to 1,653 in September 2026 with organic marketing. Real reports, honest notes.",
         canonical: `${SITE_ORIGIN}/case-studies/west-road-farm`,

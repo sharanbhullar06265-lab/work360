@@ -166,6 +166,16 @@ const ARTICLE_CSS = `
   color: var(--rw-ink);
   scroll-margin-top: 96px;
 }
+.rwart-body h3 {
+  font-family: "Funnel Display", "Inter", -apple-system, sans-serif;
+  font-weight: 700;
+  font-size: clamp(20px, 2vw, 24px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin: 32px 0 12px;
+  color: var(--rw-ink);
+  scroll-margin-top: 96px;
+}
 .rwart-body ul {
   margin: 0 0 26px;
   padding-left: 24px;
@@ -271,7 +281,7 @@ export default function GbpSuspendedArticle() {
         </p>
 
         <h1 className="rwart-h1">
-          Google Business Profile Suspended? How to Get It Back
+          Google Business Profile Suspended in Australia? How to Get It Back
         </h1>
 
         <div className="rwart-body">
@@ -414,6 +424,11 @@ export default function GbpSuspendedArticle() {
             Send it once. Sending several appeals for the same problem before you hear back does not speed things up, and Google asks you not to.
           </p>
 
+          <h3 id="suspended-after-video-verification">Suspended after video verification?</h3>
+          <p>
+            If your profile was suspended soon after a video verification, the video often didn't show enough proof. Google wants to see your signage or branded vehicle, your tools or stock, and that you can get into the place you manage. Don't make a new profile. If Google offers another video, record a clear one in one take. If not, appeal with papers that match your business name and address.
+          </p>
+
           <h2 id="what-papers-should-i-send">What papers should I send?</h2>
 
           <p>
@@ -506,7 +521,7 @@ export default function GbpSuspendedArticle() {
           <hr className="rwart-hr" />
 
           <p className="rwart-author">
-            Written by Sharanpreet Singh, founder of Work360Agency. Completed Google and Meta digital marketing courses.
+            Written by Sharanpreet Singh, founder of Work360Agency. He sets up and looks after Google Business Profiles for Australian small businesses, and has completed Google and Meta digital marketing courses.
           </p>
 
           <div className="rwart-cta-wrap">
@@ -515,9 +530,9 @@ export default function GbpSuspendedArticle() {
                 <span className="rw-fill" aria-hidden="true" />
                 <span className="rw-lbl">
                   <span className="rw-roll">
-                    <span className="rw-l1">Get a free audit</span>
+                    <span className="rw-l1">Get a free suspension check</span>
                     <span className="rw-l2" aria-hidden="true">
-                      Get a free audit
+                      Get a free suspension check
                     </span>
                   </span>
                 </span>

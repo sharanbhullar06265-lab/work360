@@ -11,7 +11,11 @@ type Props = {
 };
 
 const ITEMS: { title: string; text: string; link?: { href: string; label: string } }[] = [
-  { title: "Cafes & Restaurants", text: "Show up when people search “cafe near me”." },
+  {
+    title: "Cafes & Restaurants",
+    text: "Show up when people search “cafe near me”.",
+    link: { href: "/google-business-profile", label: "Google Business Profile setup and care" },
+  },
   { title: "Bakeries & Food Businesses", text: "Turn your photos and products into orders." },
   {
     title: "Farm Stalls",

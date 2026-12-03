@@ -304,7 +304,7 @@ export default function WestRoadFarmCaseStudy() {
           <span className="rwart-read">4 MIN READ</span>
         </p>
 
-        <h1 className="rwart-h1">West Road Farm: More Local People Discovering the Farm</h1>
+        <h1 className="rwart-h1">West Road Farm, Swan Valley: Google Profile Views from 49 to 1,653</h1>
 
         <div className="rwart-body">
           <div className="rwart-short">
