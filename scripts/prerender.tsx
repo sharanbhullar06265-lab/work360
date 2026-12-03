@@ -64,6 +64,21 @@ export function renderRouteWithMeta(templateHtml: string, meta: RouteMeta): stri
   );
 
   html = html.replace(
+    /<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/?>/,
+    () => `<meta name="twitter:title" content="${escapeHtmlAttr(meta.title)}" />`
+  );
+
+  html = html.replace(
+    /<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/?>/,
+    () => `<meta name="twitter:description" content="${escapeHtmlAttr(meta.description)}" />`
+  );
+
+  html = html.replace(
+    /<meta\s+name="twitter:image"\s+content="[^"]*"\s*\/?>/,
+    () => `<meta name="twitter:image" content="${escapeHtmlAttr(meta.ogImage)}" />`
+  );
+
+  html = html.replace(
     /<!--robots-meta-->|<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/,
     () => (meta.noindex ? `<meta name="robots" content="noindex" />` : '')
   );
