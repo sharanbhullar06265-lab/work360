@@ -16,7 +16,7 @@ export const SITE_CONFIG = {
   timezone: "Australia/Perth",
   rating: "",
   reviewsCount: "",
-  socials: "Instagram:https://www.instagram.com/work360agency,Facebook:https://www.facebook.com/work360agency,LinkedIn:https://www.linkedin.com/company/work360agency,Trustpilot:https://www.trustpilot.com/review/work360agency.com",
+  socials: "Instagram:https://www.instagram.com/work360agency,Facebook:https://www.facebook.com/work360agency,LinkedIn:https://www.linkedin.com/company/work360agency,Trustpilot:https://www.trustpilot.com/review/work360agency.com,Clutch:https://clutch.co/profile/work360agency",
   announcement: "Now taking new clients",
   brandsGrown: "",
 };
@@ -780,7 +780,7 @@ export const CMS_ROWS: CmsRowData[] = [
     "f8": "Australia/Perth",
     "f9": "",
     "f10": "",
-    "f11": "Instagram:https://www.instagram.com/work360agency,Facebook:https://www.facebook.com/work360agency,LinkedIn:https://www.linkedin.com/company/work360agency,Trustpilot:https://www.trustpilot.com/review/work360agency.com",
+    "f11": "Instagram:https://www.instagram.com/work360agency,Facebook:https://www.facebook.com/work360agency,LinkedIn:https://www.linkedin.com/company/work360agency,Trustpilot:https://www.trustpilot.com/review/work360agency.com,Clutch:https://clutch.co/profile/work360agency",
     "f12": "Now taking new clients",
     "f13": "",
     "f14": "",

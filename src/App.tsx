@@ -191,6 +191,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
           "https://www.facebook.com/work360agency",
           "https://www.linkedin.com/company/work360agency",
           "https://www.trustpilot.com/review/work360agency.com",
+          "https://clutch.co/profile/work360agency",
           "https://techbehemoths.com/company/work360agency",
           "https://www.sortlist.com/agency/work360agency",
         ],
