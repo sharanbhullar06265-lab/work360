@@ -50,6 +50,11 @@ export const GBP_FAQ_ITEMS: Array<{ question: string; answer: string }> = [
       "We check the likely reason for free. If you want help with the appeal, it's A$199 one time. Monthly care clients get their first appeal free. We prepare the appeal and you send it to Google yourself. We can't promise Google will approve it.",
   },
   {
+    question: "How do I pay, and is GST added?",
+    answer:
+      "We send you an invoice in Australian dollars. No GST is added, because we are not registered for Australian GST. Prices are the same as on this page.",
+  },
+  {
     question: "Do you only work with Perth businesses?",
     answer:
       "No. We work remotely with small businesses anywhere in Australia, by email or WhatsApp.",
