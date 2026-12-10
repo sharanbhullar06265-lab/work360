@@ -583,7 +583,7 @@ export default function GbpFreeArticle() {
           </ol>
 
           <p>
-            Then add real photos and ask happy customers for a review. Never pay for reviews or offer anything in return for them.
+            Then add real photos and ask every customer for an honest review. Never pay for reviews or offer anything in return for them.
           </p>
 
           <h2 id="home-or-online-only-business">Can a home or online-only business get one?</h2>
