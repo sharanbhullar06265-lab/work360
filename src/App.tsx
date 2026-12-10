@@ -9,9 +9,11 @@ import LocalSeoPerthArticle from "./LocalSeoPerthArticle";
 import InstagramReelsArticle from "./InstagramReelsArticle";
 import FacebookAdsArticle from "./FacebookAdsArticle";
 import GbpSuspendedArticle from "./GbpSuspendedArticle";
+import GbpFreeArticle from "./GbpFreeArticle";
 import WestRoadFarmCaseStudy from "./WestRoadFarmCaseStudy";
 import RwWhoWeHelp from "./RwWhoWeHelp";
 import { GBP_SUSPENDED_FAQ } from "./gbpSuspendedFaq";
+import { GBP_FREE_FAQ } from "./gbpFreeFaq";
 import GoogleBusinessProfilePage from "./GoogleBusinessProfilePage";
 import { GBP_FAQ_ITEMS } from "./gbpFaq";
 import LocalSeoPage from "./LocalSeoPage";
@@ -100,11 +102,13 @@ function makeBlogPostingJsonLd(opts: {
   canonical: string;
   image: string;
   datePublished: string;
+  inLanguage?: string;
 }) {
   return {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: opts.headline,
+    ...(opts.inLanguage ? { inLanguage: opts.inLanguage } : {}),
     description: opts.description,
     url: opts.canonical,
     mainEntityOfPage: {
@@ -475,6 +479,28 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       makeFaqPageJsonLd(GBP_SUSPENDED_FAQ),
     ],
   },
+  "/blog/is-google-business-profile-free": {
+    path: "/blog/is-google-business-profile-free",
+    title: "Is Google Business Profile Free? Real Costs in Australia",
+    description:
+      "Yes, Google Business Profile is free. See what really costs money in Australia, what agencies charge, and how to spot scam calls about your listing.",
+    canonical: `${SITE_ORIGIN}/blog/is-google-business-profile-free`,
+    ogImage: DEFAULT_OG_IMAGE,
+    ogType: "article",
+    lastmod: "2026-12-11",
+    jsonLd: [
+      makeBlogPostingJsonLd({
+        headline: "Is Google Business Profile Free? What It Really Costs in Australia",
+        description:
+          "Yes, Google Business Profile is free. See what really costs money in Australia, what agencies charge, and how to spot scam calls about your listing.",
+        canonical: `${SITE_ORIGIN}/blog/is-google-business-profile-free`,
+        image: DEFAULT_OG_IMAGE,
+        datePublished: "2026-12-11",
+        inLanguage: "en-AU",
+      }),
+      makeFaqPageJsonLd(GBP_FREE_FAQ),
+    ],
+  },
   "/case-studies/west-road-farm": {
     path: "/case-studies/west-road-farm",
     title: "West Road Farm Case Study: Google Profile Growth | Work360Agency",
@@ -549,6 +575,7 @@ const BLOG_ARTICLE_PATHS = new Set([
   "/blog/instagram-reels-small-business",
   "/blog/facebook-ads-small-business",
   "/blog/google-business-profile-suspended",
+  "/blog/is-google-business-profile-free",
   "/case-studies/west-road-farm",
   "/privacy",
   "/terms",
@@ -911,6 +938,10 @@ export default function App({ initialPath }: { initialPath?: string }) {
       ) : currentPath === "/blog/google-business-profile-suspended" ? (
         <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
           <GbpSuspendedArticle />
+        </main>
+      ) : currentPath === "/blog/is-google-business-profile-free" ? (
+        <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
+          <GbpFreeArticle />
         </main>
       ) : currentPath === "/case-studies/west-road-farm" ? (
         <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
