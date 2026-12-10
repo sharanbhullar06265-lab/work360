@@ -142,7 +142,7 @@ export default function LocalSeoPage() {
         </a>
 
         <h1 className="rwart-h1">
-          Local SEO for small businesses in Perth and across Australia
+          Local SEO services for small businesses in Perth and across Australia
         </h1>
 
         <div className="rwart-short">
@@ -153,6 +153,17 @@ export default function LocalSeoPage() {
           <h2 id="who-is-this-for">Who is this for?</h2>
           <p>
             Cafes, trades, salons, clinics, farm stalls and shops that get customers from Google, but don't show up on page one.
+          </p>
+
+          <h2 id="local-seo-for-perth-from-a-remote-agency">Can a remote agency do local SEO for a Perth business?</h2>
+          <p>
+            Yes. Local SEO doesn't need a desk in Perth. It needs the right work on your website, your Google Business Profile and the sites that link to you.
+          </p>
+          <p>
+            Work360Agency is run by founder Sharanpreet Singh from Punjab, India. We don't have a Perth office, and we don't pretend to. You deal with the founder directly by email or WhatsApp, and you get updates you can read when it suits you.
+          </p>
+          <p>
+            Whether you're a tradie in Wangara, a cafe in Fremantle or a clinic in Joondalup, the job is the same: make sure Google knows exactly what you do and which suburbs you serve, then give it reasons to trust you over the business down the road.
           </p>
 
           <h2 id="what-do-you-get-each-month">What do you get each month? (from $900 a month)</h2>
@@ -167,6 +178,9 @@ export default function LocalSeoPage() {
           <h2 id="what-results-have-we-seen">What results have we seen?</h2>
           <p>
             West Road Farm, a farm stall in Western Australia: In September 2026, our first full month of work, 1,653 people viewed the profile and there were 98 profile interactions (calls, directions, website clicks and messages).
+          </p>
+          <p>
+            Before we started, in June 2026, the profile had 49 views. Read the <a href="/case-studies/west-road-farm">full West Road Farm case study</a>.
           </p>
 
           <h2 id="how-we-work">How we work</h2>
@@ -198,6 +212,21 @@ export default function LocalSeoPage() {
           <p>
             <strong className="rwart-faq-q">What happens if I stop?</strong>
             Your website and Google profile stay yours.
+          </p>
+
+          <p>
+            <strong className="rwart-faq-q">How much does local SEO cost in Perth?</strong>
+            Our local SEO starts from A$900 a month, with no lock-in. If you only need your Google profile fixed, setup is A$299, then A$199 a month. Prices are in AUD with no GST added.
+          </p>
+
+          <p>
+            <strong className="rwart-faq-q">Do I need a shopfront in Perth to show on Google Maps?</strong>
+            No. If you travel to your customers, like most tradies, you can hide your address and show the suburbs you serve. You do need to meet customers in person. Online-only businesses can't have a Google profile.
+          </p>
+
+          <p>
+            <strong className="rwart-faq-q">Do you have an office in Perth?</strong>
+            No. We work remotely from Punjab, India, and do everything by email or WhatsApp. You always deal with the founder directly.
           </p>
 
           <p>

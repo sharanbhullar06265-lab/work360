@@ -262,7 +262,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   },
   "/local-seo": {
     path: "/local-seo",
-    title: "Local SEO for Perth and Australian Small Businesses | Work360Agency",
+    title: "Local SEO Agency for Perth Small Businesses | Work360Agency",
     description:
       "Local SEO for small businesses in Perth and across Australia. Website fixes, keyword map, Google profile updates, trusted links. From $900/month, no lock-in.",
     canonical: `${SITE_ORIGIN}/local-seo`,
@@ -300,6 +300,21 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         {
           question: "What happens if I stop?",
           answer: "Your website and Google profile stay yours.",
+        },
+        {
+          question: "How much does local SEO cost in Perth?",
+          answer:
+            "Our local SEO starts from A$900 a month, with no lock-in. If you only need your Google profile fixed, setup is A$299, then A$199 a month. Prices are in AUD with no GST added.",
+        },
+        {
+          question: "Do I need a shopfront in Perth to show on Google Maps?",
+          answer:
+            "No. If you travel to your customers, like most tradies, you can hide your address and show the suburbs you serve. You do need to meet customers in person. Online-only businesses can't have a Google profile.",
+        },
+        {
+          question: "Do you have an office in Perth?",
+          answer:
+            "No. We work remotely from Punjab, India, and do everything by email or WhatsApp. You always deal with the founder directly.",
         },
       ]),
     ],
