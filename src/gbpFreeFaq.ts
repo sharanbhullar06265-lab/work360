@@ -22,6 +22,6 @@ export const GBP_FREE_FAQ: Array<{ question: string; answer: string }> = [
   },
   {
     "question": "Does Google charge for reviews?",
-    "answer": "No. Reviews are free. Never buy reviews or offer discounts or gifts for them. It breaks Google's rules and Australian consumer law."
+    "answer": "No. Reviews are free. Google doesn't allow reviews given in return for anything, like a discount or a gift. In Australia, the ACCC also warns that rewarding positive reviews can mislead customers."
   }
 ];
