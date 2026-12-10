@@ -49,6 +49,30 @@ export interface CmsRowData {
 export const CMS_ROWS: CmsRowData[] = [
   {
     "rw-row": "posts",
+    "slug": "is-google-business-profile-free",
+    "f1": "Is Google Business Profile free? What it really costs in Australia",
+    "f2": "Google profile",
+    "f3": "Dec 11, 2026",
+    "f4": "7 min",
+    "f5": "Yes, it's free from Google. What does cost money, what Australian agencies charge, and how to spot scam calls about your listing.",
+    "f6": "A Google Business Profile is free. Google doesn't charge to create it, verify it, keep it or get it back after a suspension. You only pay if you choose to: for Google Ads, a paid business email, a website, or someone to look after it.",
+    "f7": "",
+    "f8": "",
+    "f9": "",
+    "f10": "",
+    "f11": "",
+    "f12": "",
+    "f13": "",
+    "f14": "",
+    "f15": "",
+    "f16": "",
+    "n1": "1",
+    "n2": "0",
+    "img": "/assets/blog-gbp-free.webp",
+    "img2": ""
+  },
+  {
+    "rw-row": "posts",
     "slug": "local-seo-perth",
     "f1": "Local SEO in Perth: what still moves the Google map pack",
     "f2": "SEO",
@@ -66,7 +90,7 @@ export const CMS_ROWS: CmsRowData[] = [
     "f14": "",
     "f15": "",
     "f16": "",
-    "n1": "1",
+    "n1": "3",
     "n2": "0",
     "img": "/assets/urlaubstracker-ZXgGLpUF8cg-unsplash.jpg",
     "img2": ""
@@ -90,7 +114,7 @@ export const CMS_ROWS: CmsRowData[] = [
     "f14": "",
     "f15": "",
     "f16": "",
-    "n1": "2",
+    "n1": "4",
     "n2": "0",
     "img": "https://framerusercontent.com/images/87wKn5rFSjsCMUA9My0OUYJ4dM.webp?width=2000&height=1116",
     "img2": ""
@@ -114,7 +138,7 @@ export const CMS_ROWS: CmsRowData[] = [
     "f14": "",
     "f15": "",
     "f16": "",
-    "n1": "3",
+    "n1": "2",
     "n2": "0",
     "img": "/assets/blog-gbp-suspended.webp",
     "img2": ""

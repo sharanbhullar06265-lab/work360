@@ -10,6 +10,7 @@ import InstagramReelsArticle from "./InstagramReelsArticle";
 import FacebookAdsArticle from "./FacebookAdsArticle";
 import GbpSuspendedArticle from "./GbpSuspendedArticle";
 import GbpFreeArticle from "./GbpFreeArticle";
+import BlogIndexPage from "./BlogIndexPage";
 import WestRoadFarmCaseStudy from "./WestRoadFarmCaseStudy";
 import RwWhoWeHelp from "./RwWhoWeHelp";
 import { GBP_SUSPENDED_FAQ } from "./gbpSuspendedFaq";
@@ -347,6 +348,32 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       ]),
     ],
   },
+  "/blog": {
+    path: "/blog",
+    title: "Small Business Marketing Blog for Australia | Work360Agency",
+    description:
+      "Plain-English guides on Google Business Profile, local SEO, social media and ads for small businesses in Perth and across Australia.",
+    canonical: `${SITE_ORIGIN}/blog`,
+    ogImage: DEFAULT_OG_IMAGE,
+    ogType: "website",
+    lastmod: "2026-12-11",
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        name: "Work360Agency blog",
+        description:
+          "Plain-English guides on Google Business Profile, local SEO, social media and ads for small businesses in Perth and across Australia.",
+        url: `${SITE_ORIGIN}/blog`,
+        inLanguage: "en-AU",
+        publisher: {
+          "@type": "Organization",
+          name: "Work360Agency",
+          url: SITE_ORIGIN,
+        },
+      },
+    ],
+  },
   "/blog/local-seo-perth": {
     path: "/blog/local-seo-perth",
     title: "Local SEO in Perth: how to show up on Google Maps",
@@ -571,6 +598,7 @@ const BLOG_ARTICLE_PATHS = new Set([
   "/google-business-profile",
   "/local-seo",
   "/social-media-management",
+  "/blog",
   "/blog/local-seo-perth",
   "/blog/instagram-reels-small-business",
   "/blog/facebook-ads-small-business",
@@ -904,7 +932,7 @@ export default function App({ initialPath }: { initialPath?: string }) {
         ctaLabel="Get a free audit"
         ctaLink="/#free-audit"
         followLabel="Follow"
-        links="Home:/, Services:/#services, Google Profile:/google-business-profile, Work:/#work, Pricing:/#pricing, About:/#about, Blog:/#blog"
+        links="Home:/, Services:/#services, Google Profile:/google-business-profile, Work:/#work, Pricing:/#pricing, About:/#about, Blog:/blog"
         menuLabel="Menu"
         timeLabel="Perth time"
         style={{ width: "100%" }}
@@ -922,6 +950,10 @@ export default function App({ initialPath }: { initialPath?: string }) {
       ) : currentPath === "/social-media-management" ? (
         <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
           <SocialMediaManagementPage />
+        </main>
+      ) : currentPath === "/blog" ? (
+        <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
+          <BlogIndexPage />
         </main>
       ) : currentPath === "/blog/local-seo-perth" ? (
         <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
@@ -979,7 +1011,7 @@ export default function App({ initialPath }: { initialPath?: string }) {
             heading="Get seen by|the *right crowd.*"
             hint="Move to reach · click to launch a campaign"
             navCta="Get a free audit"
-            navLinks="Services:/#services, Google Profile:/google-business-profile, Work:/#work, Pricing:/#pricing, About:/#about, Blog:/#blog"
+            navLinks="Services:/#services, Google Profile:/google-business-profile, Work:/#work, Pricing:/#pricing, About:/#about, Blog:/blog"
             primary="Get a free audit"
             primaryLink="/#free-audit"
             secondary="See real results"
@@ -1199,7 +1231,7 @@ export default function App({ initialPath }: { initialPath?: string }) {
             {...THEME_TOKENS}
             bpHint="auto"
             button="All articles"
-            buttonLink="/#blog"
+            buttonLink="/blog"
             chip="▲|PERTH TIPS"
             count={3}
             eyebrow="(09) Insights"
@@ -1253,7 +1285,7 @@ export default function App({ initialPath }: { initialPath?: string }) {
           legal="Privacy:/privacy, Terms:/terms, Refunds:/refunds"
           madeWith="Built by Work360Agency"
           madeWithLink=""
-          resources="Blog:/#blog, Pricing:/#pricing, FAQ:/#faq"
+          resources="Blog:/blog, Pricing:/#pricing, FAQ:/#faq"
           resourcesTitle="Resources"
           reveal={false}
           servicesTitle="Services"

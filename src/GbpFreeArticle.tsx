@@ -317,7 +317,7 @@ export default function GbpFreeArticle() {
     <article className="rw rwart">
       <style dangerouslySetInnerHTML={{ __html: ARTICLE_CSS }} />
       <div className="rwart-col">
-        <a href="/#blog" className="rwart-back">
+        <a href="/blog" className="rwart-back">
           ← All articles
         </a>
 
