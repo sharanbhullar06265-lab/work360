@@ -150,9 +150,17 @@ export default function LocalSeoPage() {
         </div>
 
         <div className="rwart-body">
-          <h2 id="who-is-this-for">Who is this for?</h2>
+          <h2 id="who-is-this-for">Who is this small business SEO for?</h2>
           <p>
-            Cafes, trades, salons, clinics, farm stalls and shops that get customers from Google, but don't show up on page one.
+            Cafes, tradies, landscapers, locksmiths, pest control, salons, clinics, farm stalls and shops that get customers from Google, but don't show up on page one.
+          </p>
+
+          <h2 id="seo-for-tradies-and-landscapers">Do you do SEO for tradies and landscapers?</h2>
+          <p>
+            Yes. For trades, most jobs come from people searching a service plus a suburb, like "landscaper Rockingham" or "locksmith near me". So we make sure Google can see exactly which jobs you do and which suburbs you go to.
+          </p>
+          <p>
+            That means a clear service area on your Google Business Profile, a page on your website for each main service, real photos of finished jobs, and asking happy customers to mention the job and suburb in their review. No fake reviews, and no made-up addresses.
           </p>
 
           <h2 id="local-seo-for-perth-from-a-remote-agency">Can a remote agency do local SEO for a Perth business?</h2>
@@ -163,7 +171,7 @@ export default function LocalSeoPage() {
             Work360Agency is run by founder Sharanpreet Singh from Punjab, India. We don't have a Perth office, and we don't pretend to. You deal with the founder directly by email or WhatsApp, and you get updates you can read when it suits you.
           </p>
           <p>
-            Whether you're a tradie in Wangara, a cafe in Fremantle or a clinic in Joondalup, the job is the same: make sure Google knows exactly what you do and which suburbs you serve, then give it reasons to trust you over the business down the road.
+            We can help businesses anywhere in Perth and WA, from Joondalup to Rockingham and Mandurah. Whether you're a tradie in Wangara, a cafe in Fremantle or a clinic in Joondalup, the job is the same: make sure Google knows exactly what you do and which suburbs you serve, then give it reasons to trust you over the business down the road.
           </p>
 
           <h2 id="what-do-you-get-each-month">What do you get each month? (from $900 a month)</h2>
