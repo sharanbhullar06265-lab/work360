@@ -317,6 +317,42 @@ export default function WestRoadFarmCaseStudy() {
             West Road Farm is a local farm stall run by the Khehra family in Swan Valley, Western Australia. Work360Agency helped improve the farm's online visibility through Google Business Profile optimisation and organic social media marketing.
           </p>
 
+          <h2 id="day-one-audit">What did we find on day one?</h2>
+          <p>
+            Before changing anything, we checked the farm's Google Business Profile and Facebook page in September 2026. This is the same kind of check you get in our free audit.
+          </p>
+
+          <table className="rwart-tbl">
+            <thead>
+              <tr>
+                <th>What we found</th>
+                <th>What we fixed first</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Google profile had no categories or description showing</td>
+                <td>Categories and description added (28 Sep 2026)</td>
+              </tr>
+              <tr>
+                <td>No opening hours on the Google profile</td>
+                <td>Opening hours added (28 Sep 2026)</td>
+              </tr>
+              <tr>
+                <td>No Google posts, photos or products</td>
+                <td>4 products, 4 new photos and Google posts added (1 Oct 2026)</td>
+              </tr>
+              <tr>
+                <td>Facebook group posts got views, but almost no follows or comments</td>
+                <td>New group posting rules: a different caption each time, a gap between groups, and a question to start a chat</td>
+              </tr>
+              <tr>
+                <td>Same caption posted in many groups at once, with 17 hashtags</td>
+                <td>Fewer hashtags and one clear message per post</td>
+              </tr>
+            </tbody>
+          </table>
+
           <h2 id="what-we-did">What Work360Agency did</h2>
 
           <h3>Google Business Profile</h3>

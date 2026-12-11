@@ -187,7 +187,7 @@ export default function LocalSeoPage() {
 
           <h2 id="what-happens-in-the-first-30-days">What happens in the first 30 days?</h2>
           <ol>
-            <li><strong>Week 1:</strong> free audit and a keyword map (the exact words your customers type).</li>
+            <li><strong>Week 1:</strong> free audit and a keyword map (the exact words your customers type). See <a href="/case-studies/west-road-farm#day-one-audit">what a real day-one audit found</a>.</li>
             <li><strong>Week 2:</strong> we fix your Google Business Profile.</li>
             <li><strong>Week 3:</strong> website fixes and your first 5 directory listings.</li>
             <li><strong>Week 4:</strong> your first improved or new page, and your first report.</li>
