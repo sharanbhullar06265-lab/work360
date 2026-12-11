@@ -459,6 +459,14 @@ export default function WestRoadFarmCaseStudy() {
           </figure>
 
           <h2 id="owner-feedback">What the Khehra family reported</h2>
+          <div className="rwart-short">
+            <p>
+              "We run West Road Farm, an organic farm stall in the Swan Valley, Perth. Sharanpreet from Work360Agency took over our Google Business Profile in August and set it up properly. Our profile views on Google went from 49 in June to 1,653 in September. Locals now find us much more easily on Google Maps."
+            </p>
+            <p>
+              West Road Farm, 5-star review on <a href="https://www.trustpilot.com/review/work360agency.com" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+            </p>
+          </div>
           <p>The Khehra family told Work360Agency that:</p>
           <ul>
             <li>Sales doubled in November compared with the previous month.</li>
