@@ -21,6 +21,18 @@ export const GBP_FREE_FAQ: Array<{ question: string; answer: string }> = [
     "answer": "You can have one profile for each real location. You can't make extra profiles for the same business at the same place. Managing several profiles from one Google account is free."
   },
   {
+    "question": "Is a Google business account free?",
+    "answer": "The Google Business Profile is free. People often mix it up with Google Workspace, which gives you a business email like you@yourbusiness.com.au. Google Workspace is a paid monthly plan. You don't need it to have a free profile. A normal Google account works."
+  },
+  {
+    "question": "Can I promote my business on Google for free?",
+    "answer": "Yes. Posts, photos, offers, updates and replies to reviews on your profile are all free. They help people choose you once they find you. Paying only starts if you run Google Ads, which put you in the \"Sponsored\" spots."
+  },
+  {
+    "question": "Are there free alternatives to Google Business Profile?",
+    "answer": "There are other free listings, like Apple Business Connect for Apple Maps and Bing Places for Bing. They don't replace Google, but they're free and help more people find you. Keep your name, address and phone the same on all of them."
+  },
+  {
     "question": "Does Google charge for reviews?",
     "answer": "No. Reviews are free. Google doesn't allow reviews given in return for anything, like a discount or a gift. In Australia, the ACCC also warns that rewarding positive reviews can mislead customers."
   }
