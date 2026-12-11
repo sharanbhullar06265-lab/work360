@@ -52,7 +52,7 @@ export const GBP_FAQ_ITEMS: Array<{ question: string; answer: string }> = [
   {
     question: "How do I pay, and is GST added?",
     answer:
-      "We send you an invoice in Australian dollars. No GST is added, because we are not registered for Australian GST. Prices are the same as on this page.",
+      "We send you an invoice in Australian dollars, and you pay by bank transfer. No GST is added, because we are not registered for Australian GST. Prices are the same as on this page. Your bank may charge a small fee for an overseas transfer.",
   },
   {
     question: "Do you only work with Perth businesses?",
@@ -83,10 +83,5 @@ export const GBP_FAQ_ITEMS: Array<{ question: string; answer: string }> = [
     question: "What hours are you available?",
     answer:
       "Every day, 1:30 PM to 6:30 PM Perth time (AWST), by email or WhatsApp. We reply within 24 hours. All your posts and review replies are written in Australian English.",
-  },
-  {
-    question: "How do I pay?",
-    answer:
-      "You pay in Australian dollars (AUD) by bank transfer. Our bank details are on your invoice. No GST is added. Your bank may charge a small fee for an overseas transfer.",
   },
 ];
