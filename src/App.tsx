@@ -1043,8 +1043,8 @@ export default function App({ initialPath }: { initialPath?: string }) {
           <RwClients
             {...THEME_TOKENS}
             bpHint="auto"
-            clients="Facebook views, Engagement, New followers, Comments, Messages, Group post reach, Reel views, Shares, Google Profile views, Instagram reach"
-            badges="390k;41k;1,500+;150+;70+;30k+;8k+;18+;507;1,500"
+            clients="Facebook views, Engagement, New followers, Comments, Messages, Group post reach, Reel views, Shares, Google views (Sept), Instagram reach"
+            badges="390k;41k;1,500+;150+;70+;30k+;8k+;18+;1,653;1,500"
             clientsCount=""
             eyebrow="(00) Real results"
             heading="Real numbers from a|*Perth farm stall*."
