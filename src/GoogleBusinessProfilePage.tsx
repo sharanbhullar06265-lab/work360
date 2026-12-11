@@ -236,7 +236,7 @@ export default function GoogleBusinessProfilePage() {
         </h1>
 
         <div className="rwart-short">
-          Short answer: We set up or fix your Google Business Profile for A$299, then look after it for A$199 a month. You get the right category, full details, fresh photos, weekly posts and a reply to every review, so more local customers find you on Google Maps. No lock-in contract.
+          Short answer: We set up or fix your Google Business Profile for A$299, then look after it for A$199 a month. You get the right category, full details, fresh photos, weekly posts and a reply to every review, so more local customers find you on Google Maps. No lock-in contract. Just need it fixed once? A$299, done in 5 working days. No monthly plan needed.
         </div>
 
         <div className="rwart-body">
