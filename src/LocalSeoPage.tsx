@@ -160,7 +160,7 @@ export default function LocalSeoPage() {
             Yes. For trades, most jobs come from people searching a service plus a suburb, like "landscaper Rockingham" or "locksmith near me". So we make sure Google can see exactly which jobs you do and which suburbs you go to.
           </p>
           <p>
-            That means a clear service area on your Google Business Profile, a page on your website for each main service, real photos of finished jobs, and asking every customer for an honest review that mentions the job and suburb. No fake reviews, and no made-up addresses.
+            That means a clear service area on your Google Business Profile, a page on your website for each main service, real photos of finished jobs, and asking every customer for an honest review. We never tell customers what to write, because Google doesn't allow it. No fake reviews, and no made-up addresses.
           </p>
 
           <h2 id="local-seo-for-perth-from-a-remote-agency">Can a remote agency do local SEO for a Perth business?</h2>
