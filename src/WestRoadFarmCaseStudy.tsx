@@ -317,6 +317,19 @@ export default function WestRoadFarmCaseStudy() {
             West Road Farm is a local farm stall run by the Khehra family in Swan Valley, Western Australia. Work360Agency helped improve the farm's online visibility through Google Business Profile optimisation and organic social media marketing.
           </p>
 
+          <p>
+            <strong>Services used:</strong> Google Business Profile management, organic Facebook and Instagram posts, and sharing in local community Facebook groups. See <a href="https://www.google.com/maps/search/?api=1&amp;query=West+Road+Farm+8931+W+Swan+Rd+Henley+Brook+WA+6055" target="_blank" rel="noopener noreferrer">West Road Farm on Google Maps</a>.
+          </p>
+
+          <h2 id="timeline">When did the work start?</h2>
+          <ul>
+            <li><strong>Late June 2026:</strong> the Google profile was new (49 views that month).</li>
+            <li><strong>26 August 2026:</strong> Work360Agency started working with the farm.</li>
+            <li><strong>16 September 2026:</strong> we got manager access to the Google profile.</li>
+            <li><strong>28 September to 1 October 2026:</strong> categories, description, hours, products and photos fixed.</li>
+            <li><strong>September 2026:</strong> our first full month of work (1,653 profile views).</li>
+          </ul>
+
           <h2 id="day-one-audit">What did we find on day one?</h2>
           <p>
             Before changing anything, we checked the farm's Google Business Profile and Facebook page in September 2026. This is the same kind of check you get in our free audit.
@@ -409,6 +422,11 @@ export default function WestRoadFarmCaseStudy() {
                 <td>August to September 2026</td>
                 <td>2,209</td>
                 <td>132</td>
+              </tr>
+              <tr>
+                <td>October and November 2026 (two months together)</td>
+                <td>4,156</td>
+                <td>610</td>
               </tr>
             </tbody>
           </table>
