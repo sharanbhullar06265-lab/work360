@@ -179,7 +179,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-12-03",
+    lastmod: "2026-12-11",
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -212,7 +212,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/google-business-profile`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-12-03",
+    lastmod: "2026-12-11",
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -268,7 +268,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/local-seo`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-11-29",
+    lastmod: "2026-12-11",
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -327,7 +327,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/social-media-management`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-11-25",
+    lastmod: "2026-12-11",
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -397,7 +397,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/blog/local-seo-perth`,
     ogImage: `${SITE_ORIGIN}/assets/urlaubstracker-ZXgGLpUF8cg-unsplash.jpg`,
     ogType: "article",
-    lastmod: localSeoDate,
+    lastmod: "2026-12-11",
     jsonLd: [
       makeBlogPostingJsonLd({
         headline: "Local SEO in Perth: what still moves the Google map pack",
@@ -434,7 +434,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/blog/instagram-reels-small-business`,
     ogImage: "https://framerusercontent.com/images/87wKn5rFSjsCMUA9My0OUYJ4dM.webp?width=1900&height=1200",
     ogType: "article",
-    lastmod: "2026-11-29",
+    lastmod: "2026-12-11",
     jsonLd: [
       makeBlogPostingJsonLd({
         headline: "Reels that sell: the 3-second rule for small businesses",
@@ -471,7 +471,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/blog/facebook-ads-small-business`,
     ogImage: "https://framerusercontent.com/images/NtmyAnUBIcfQXkgdgwQGB2dIVY.webp?width=2000&height=1333",
     ogType: "article",
-    lastmod: fbAdsDate,
+    lastmod: "2026-12-11",
     jsonLd: [
       makeBlogPostingJsonLd({
         headline: "ROAS is not profit: what to check in your Facebook ads",
@@ -508,7 +508,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/blog/google-business-profile-suspended`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "article",
-    lastmod: "2026-12-03",
+    lastmod: "2026-12-11",
     jsonLd: [
       makeBlogPostingJsonLd({
         headline: "Google Business Profile Suspended in Australia? How to Get It Back",
@@ -551,7 +551,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/case-studies/west-road-farm`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "article",
-    lastmod: "2026-12-03",
+    lastmod: "2026-12-11",
     jsonLd: [
       makeBlogPostingJsonLd({
         headline: "West Road Farm, Swan Valley: Google Profile Views from 49 to 1,653",
@@ -570,7 +570,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/privacy`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-11-20",
+    lastmod: "2026-12-11",
   },
   "/terms": {
     path: "/terms",
@@ -579,7 +579,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/terms`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-11-20",
+    lastmod: "2026-12-11",
   },
   "/refunds": {
     path: "/refunds",
@@ -588,7 +588,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/refunds`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-11-20",
+    lastmod: "2026-12-11",
   },
 };
 
