@@ -171,7 +171,7 @@ export default function SocialMediaManagementPage() {
 
           <h2 id="what-results-have-we-seen">What results have we seen?</h2>
           <p>
-            West Road Farm, a farm stall in Western Australia: Facebook followers went from 220 to 1,576. In 28 days the page reached 390,000 views, and once got 34 new followers in 1 hour.
+            West Road Farm, a farm stall in Western Australia: Facebook followers went from 220 when we started in August 2026 to 1,576. In 28 days the page reached 390,000 views, and once got 34 new followers in 1 hour.
           </p>
 
           <h2 id="how-we-work">How we work</h2>
