@@ -404,6 +404,10 @@ export default function GbpSuspendedArticle() {
           <h2 id="how-do-i-send-the-appeal">How do I send the appeal?</h2>
 
           <p>
+            Have every document ready before you start. Google's help says once you open the evidence form, you must submit it within 60 minutes, or it won't be attached to your appeal.
+          </p>
+
+          <p>
             Here's how Google's Appeals Tool works:
           </p>
 
