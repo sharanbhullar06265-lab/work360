@@ -1223,7 +1223,7 @@ export default function App({ initialPath }: { initialPath?: string }) {
             perMonth="/mo"
             quarterly="Quarterly"
             saveTag="−10%"
-            sub="Pick the channels you need. Every plan comes with a strategist and a plain-number monthly report."
+            sub="Pick the channels you need. Every plan is done by the founder, with a plain-number monthly report."
             style={{ width: "100%" }}
           />
         </div>

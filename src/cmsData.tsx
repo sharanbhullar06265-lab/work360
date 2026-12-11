@@ -390,7 +390,7 @@ export const CMS_ROWS: CmsRowData[] = [
     "f2": "3000",
     "f3": "2700",
     "f4": "Every channel, one plan.",
-    "f5": "Google profile + social + ads;Work directly with the founder;Content + design;Landing pages;Priority support",
+    "f5": "Google profile + social + ads;Weekly WhatsApp update;Content + design;Landing pages;Priority support",
     "f6": "Get a free audit",
     "f7": "",
     "f8": "",
