@@ -324,8 +324,7 @@ export default function WestRoadFarmCaseStudy() {
           <h2 id="timeline">When did the work start?</h2>
           <ul>
             <li><strong>Late June 2026:</strong> the Google profile was new (49 views that month).</li>
-            <li><strong>26 August 2026:</strong> Work360Agency started working with the farm.</li>
-            <li><strong>16 September 2026:</strong> we got manager access to the Google profile.</li>
+            <li><strong>26 August 2026:</strong> Work360Agency started working with the farm and got manager access to the Google profile.</li>
             <li><strong>28 September to 1 October 2026:</strong> categories, description, hours, products and photos fixed.</li>
             <li><strong>September 2026:</strong> our first full month of work (1,653 profile views).</li>
           </ul>
