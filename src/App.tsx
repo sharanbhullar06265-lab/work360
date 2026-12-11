@@ -185,9 +185,16 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         "@context": "https://schema.org",
         "@type": "Organization",
         name: "Work360Agency",
+        alternateName: ["Work360 Agency", "Work 360 Agency"],
         url: SITE_ORIGIN,
         logo: LOGO_URL,
         image: LOGO_URL,
+        email: "hello@work360agency.com",
+        founder: {
+          "@type": "Person",
+          name: "Sharanpreet Singh",
+          sameAs: ["https://www.linkedin.com/in/sharanpreet-singh-069378440"],
+        },
         description:
           "Digital marketing for small businesses in Perth and across Australia. Google profile, local SEO, social media and ads, plain monthly reports and no lock-in.",
         areaServed: ["Perth, Western Australia", "Australia"],
