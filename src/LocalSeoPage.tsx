@@ -191,6 +191,21 @@ export default function LocalSeoPage() {
             Before we started, in June 2026, the profile had 49 views. Read the <a href="/case-studies/west-road-farm">full West Road Farm case study</a>.
           </p>
 
+          <h2 id="how-to-choose-an-seo-company-in-perth">How do you choose the best SEO company in Perth?</h2>
+          <p>
+            There's no single "best" SEO company for every business. Whether you hire an SEO company, a consultant or a specialist, these five checks help you pick one you can trust:
+          </p>
+          <ul>
+            <li><strong>No lock-in.</strong> You should be able to leave with short notice, not a 12-month contract.</li>
+            <li><strong>Your accounts stay yours.</strong> Your website, domain and Google Business Profile should be in your name, with the agency added as a manager.</li>
+            <li><strong>Plain monthly reports.</strong> You should see what was done and what changed, like calls, direction requests and rankings.</li>
+            <li><strong>No first-place guarantees.</strong> Nobody controls Google's rankings. A promise of "number one" is a red flag.</li>
+            <li><strong>Real results you can check.</strong> Ask for a real example, ideally a business like yours, and read their reviews.</li>
+          </ul>
+          <p>
+            We're happy to be judged on the same checks. Ask for a free audit and see how we work before you decide.
+          </p>
+
           <h2 id="how-we-work">How we work</h2>
           <ol>
             <li>Free audit</li>
