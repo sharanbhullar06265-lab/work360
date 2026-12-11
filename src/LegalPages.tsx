@@ -241,7 +241,7 @@ export function PrivacyPolicyPage() {
         <h1 className="rwart-h1">Privacy Policy</h1>
 
         <p className="rwart-meta">
-          <span>LAST UPDATED: 20 NOVEMBER 2026</span>
+          <span>LAST UPDATED: 11 DECEMBER 2026</span>
         </p>
 
         <div className="rwart-body">
@@ -274,12 +274,12 @@ export function PrivacyPolicyPage() {
 
           <h2>Where we keep it</h2>
           <p>
-            Form answers are stored in Google Forms and Google Sheets in our Work360 Google account. Only Work360 can see them. Payments are handled by your bank or by Razorpay. We never see or store your card details.
+            Form answers are stored in Google Forms and Google Sheets in our Work360 Google account. Only Work360 can see them. Payments are made by bank transfer through your bank. We never see or store your card details.
           </p>
 
           <h2>We do not sell your information</h2>
           <p>
-            We do not sell, rent or share your information with anyone for their marketing. We only share it with the tools we use to run the business (such as Google, Razorpay and our website host), and only as much as they need to do their job.
+            We do not sell, rent or share your information with anyone for their marketing. We only share it with the tools we use to run the business (such as Google and our website host), and only as much as they need to do their job.
           </p>
 
           <h2>Keeping your information safe</h2>
@@ -366,7 +366,7 @@ export function TermsConditionsPage() {
         <h1 className="rwart-h1">Terms &amp; Conditions</h1>
 
         <p className="rwart-meta">
-          <span>LAST UPDATED: 20 NOVEMBER 2026</span>
+          <span>LAST UPDATED: 11 DECEMBER 2026</span>
         </p>
 
         <div className="rwart-body">
@@ -388,7 +388,7 @@ export function TermsConditionsPage() {
           <ul>
             <li>Payments follow the terms in your invoice.</li>
             <li>Monthly services are paid in advance at the start of each month.</li>
-            <li>You can pay by bank transfer or through Razorpay. We do not store your card details.</li>
+            <li>You pay in Australian dollars (AUD) by bank transfer. Our bank details are on your invoice. Your bank may charge a fee for an overseas transfer.</li>
             <li>If a payment is late, we may pause or stop the work until it is paid.</li>
           </ul>
 

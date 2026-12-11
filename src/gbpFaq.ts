@@ -82,7 +82,7 @@ export const GBP_FAQ_ITEMS: Array<{ question: string; answer: string }> = [
   {
     question: "What hours are you available?",
     answer:
-      "Monday to Friday, 1:30 PM to 6:30 PM Perth time (AWST), by email or WhatsApp. We reply within 24 hours. All your posts and review replies are written in Australian English.",
+      "Every day, 1:30 PM to 6:30 PM Perth time (AWST), by email or WhatsApp. We reply within 24 hours. All your posts and review replies are written in Australian English.",
   },
   {
     question: "How do I pay?",
