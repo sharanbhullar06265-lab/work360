@@ -506,7 +506,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     description:
       "Google Business Profile suspended? Learn why it happens, what to check before you appeal, which Australian papers to send, and how to get it back safely.",
     canonical: `${SITE_ORIGIN}/blog/google-business-profile-suspended`,
-    ogImage: DEFAULT_OG_IMAGE,
+    ogImage: `${SITE_ORIGIN}/assets/og/og-gbp-suspended.jpg`,
     ogType: "article",
     lastmod: "2026-12-11",
     jsonLd: [
@@ -515,7 +515,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         description:
           "Google Business Profile suspended? Learn why it happens, what to check before you appeal, which Australian papers to send, and how to get it back safely.",
         canonical: `${SITE_ORIGIN}/blog/google-business-profile-suspended`,
-        image: DEFAULT_OG_IMAGE,
+        image: `${SITE_ORIGIN}/assets/og/og-gbp-suspended.jpg`,
         datePublished: "2026-11-22",
       }),
       makeFaqPageJsonLd(GBP_SUSPENDED_FAQ),
@@ -527,7 +527,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     description:
       "Yes, Google Business Profile is free. See what really costs money in Australia, what agencies charge, and how to spot scam calls about your listing.",
     canonical: `${SITE_ORIGIN}/blog/is-google-business-profile-free`,
-    ogImage: DEFAULT_OG_IMAGE,
+    ogImage: `${SITE_ORIGIN}/assets/og/og-gbp-free.jpg`,
     ogType: "article",
     lastmod: "2026-12-11",
     jsonLd: [
@@ -536,7 +536,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         description:
           "Yes, Google Business Profile is free. See what really costs money in Australia, what agencies charge, and how to spot scam calls about your listing.",
         canonical: `${SITE_ORIGIN}/blog/is-google-business-profile-free`,
-        image: DEFAULT_OG_IMAGE,
+        image: `${SITE_ORIGIN}/assets/og/og-gbp-free.jpg`,
         datePublished: "2026-12-11",
         inLanguage: "en-AU",
       }),
@@ -549,7 +549,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     description:
       "How a Swan Valley farm stall grew from 49 Google profile views in June to 1,653 in September 2026 with organic marketing. Real reports, honest notes.",
     canonical: `${SITE_ORIGIN}/case-studies/west-road-farm`,
-    ogImage: DEFAULT_OG_IMAGE,
+    ogImage: `${SITE_ORIGIN}/assets/og/og-west-road-farm.jpg`,
     ogType: "article",
     lastmod: "2026-12-11",
     jsonLd: [
@@ -558,7 +558,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         description:
           "How a Swan Valley farm stall grew from 49 Google profile views in June to 1,653 in September 2026 with organic marketing. Real reports, honest notes.",
         canonical: `${SITE_ORIGIN}/case-studies/west-road-farm`,
-        image: DEFAULT_OG_IMAGE,
+        image: `${SITE_ORIGIN}/assets/og/og-west-road-farm.jpg`,
         datePublished: "2026-11-25",
       }),
     ],
