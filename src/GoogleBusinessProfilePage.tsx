@@ -316,6 +316,7 @@ export default function GoogleBusinessProfilePage() {
             </table>
           </div>
           <p>You can buy setup on its own. Monthly care is optional.</p>
+          <p>Already have a profile that's set up well? If our free audit shows the basics are right, there's no setup fee. We start straight with monthly care at A$199 a month.</p>
           <p>
             Wondering what Google itself charges? Nothing. Read: <a href="/blog/is-google-business-profile-free">Is Google Business Profile free? What it really costs in Australia</a>.
           </p>
