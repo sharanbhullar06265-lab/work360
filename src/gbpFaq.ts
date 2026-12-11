@@ -79,4 +79,14 @@ export const GBP_FAQ_ITEMS: Array<{ question: string; answer: string }> = [
     answer:
       "It can help. AI tools often use facts from Google, your website and reviews when they suggest local businesses. A complete profile with real reviews gives them better facts about you. Nobody can promise an AI tool will recommend you.",
   },
+  {
+    question: "What hours are you available?",
+    answer:
+      "Monday to Friday, 1:30 PM to 6:30 PM Perth time (AWST), by email or WhatsApp. We reply within 24 hours. All your posts and review replies are written in Australian English.",
+  },
+  {
+    question: "How do I pay?",
+    answer:
+      "You pay in Australian dollars (AUD) by bank transfer. Our bank details are on your invoice. No GST is added. Your bank may charge a small fee for an overseas transfer.",
+  },
 ];
