@@ -357,7 +357,7 @@ export default function GoogleBusinessProfilePage() {
             <li><strong>Leaving is easy.</strong> Cancel with 30 days notice. No lock-in and no auto-renew traps. When you leave, we remove ourselves from your profile and you keep everything.</li>
             <li><strong>You see exactly what we did.</strong> Every month you get a list of the work done and a plain report with views, calls, directions and website clicks. Not just likes.</li>
             <li><strong>You deal with the person doing the work.</strong> Sharanpreet Singh, the founder, does your work himself. No call centre and no account managers. <a href="https://www.linkedin.com/in/sharanpreet-singh-069378440/" target="_blank" rel="noopener noreferrer">See his LinkedIn</a>.</li>
-            <li><strong>Fair prices.</strong> We are founder-led and work remotely, so there is no office to pay for. You pay for the work.</li>
+            <li><strong>Fair prices.</strong> Founder Sharanpreet Singh works remotely from Punjab, India, so there is no office to pay for. You pay for the work.</li>
             <li><strong>No fake promises.</strong> Nobody can guarantee first place on Google, so we never will.</li>
             <li><strong>No risky shortcuts.</strong> We never add extra keywords to your business name, use a fake or virtual address, or hide bad reviews. These can get your profile suspended.</li>
             <li><strong>Real reviews only.</strong> We never buy, fake or reward reviews. Google doesn't allow it, and we follow Australian consumer law.</li>
