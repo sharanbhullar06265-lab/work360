@@ -175,13 +175,23 @@ export default function LocalSeoPage() {
           </p>
 
           <h2 id="what-do-you-get-each-month">What do you get each month? (from $900 a month)</h2>
+          <p>Everything in our Google Business Profile plan, plus SEO work on your website and listings:</p>
           <ul>
-            <li>A full check of your website (speed, mobile, errors)</li>
-            <li>A keyword map: the exact words your customers type</li>
-            <li>Google Business Profile updates</li>
-            <li>Link building from real, trusted Australian sites</li>
-            <li>A simple monthly ranking report</li>
+            <li><strong>Google Business Profile:</strong> one post every week, a reply to every review within 2 working days, and the photos you send us uploaded.</li>
+            <li><strong>One page a month:</strong> we improve one page on your website, or write one new service or suburb page.</li>
+            <li><strong>Website fixes:</strong> we fix the 5 most important problems we find (speed, mobile, errors). If we don't have access to your website, we write them down clearly for your web person.</li>
+            <li><strong>Directory listings:</strong> we set up or fix your listing on 5 Australian directories, with the same name, address and phone everywhere.</li>
+            <li><strong>Links:</strong> we look for real local link chances, like your suppliers and local groups. We don't promise a number of links, because bought or fake links can hurt you.</li>
+            <li><strong>Monthly report by email:</strong> rankings, calls, direction requests, website clicks and a list of the work we did.</li>
           </ul>
+
+          <h2 id="what-happens-in-the-first-30-days">What happens in the first 30 days?</h2>
+          <ol>
+            <li><strong>Week 1:</strong> free audit and a keyword map (the exact words your customers type).</li>
+            <li><strong>Week 2:</strong> we fix your Google Business Profile.</li>
+            <li><strong>Week 3:</strong> website fixes and your first 5 directory listings.</li>
+            <li><strong>Week 4:</strong> your first improved or new page, and your first report.</li>
+          </ol>
 
           <h2 id="what-results-have-we-seen">What results have we seen?</h2>
           <p>
