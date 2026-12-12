@@ -573,7 +573,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   "/privacy": {
     path: "/privacy",
     title: "Privacy Policy | Work360Agency",
-    description: "How Work360Agency collects, uses and protects your information.",
+    description: "How Work360Agency collects, uses and protects your information, which tools we use, and how to ask us to see, change or delete your data.",
     canonical: `${SITE_ORIGIN}/privacy`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
@@ -582,7 +582,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   "/terms": {
     path: "/terms",
     title: "Terms & Conditions | Work360Agency",
-    description: "The terms for using the Work360Agency website and services.",
+    description: "The terms for using the Work360Agency website and services: how we work, payment in AUD, 30 days notice to cancel, and ad accounts that stay yours.",
     canonical: `${SITE_ORIGIN}/terms`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
@@ -591,13 +591,107 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   "/refunds": {
     path: "/refunds",
     title: "Refund Policy | Work360Agency",
-    description: "When Work360Agency gives refunds for monthly services and projects.",
+    description: "When Work360Agency gives refunds for monthly services and one-off projects, how to ask for one, and how long it takes. Plain English, no fine print.",
     canonical: `${SITE_ORIGIN}/refunds`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
     lastmod: "2026-12-11",
   },
 };
+
+// ---- Schema extras (12 Dec 2026): one Organization/Person entity graph by @id, breadcrumbs on
+// every inner page, dateModified + author details on articles, AUD offers on service pages.
+const ORG_ID = `${SITE_ORIGIN}/#organization`;
+const FOUNDER_ID = `${SITE_ORIGIN}/#founder`;
+const FOUNDER_SAME_AS = ["https://www.linkedin.com/in/sharanpreet-singh-069378440"];
+const ORG_REF = { "@type": "Organization", "@id": ORG_ID, name: "Work360Agency", url: SITE_ORIGIN };
+const FOUNDER_REF = {
+  "@type": "Person",
+  "@id": FOUNDER_ID,
+  name: "Sharanpreet Singh",
+  url: `${SITE_ORIGIN}/about`,
+  sameAs: FOUNDER_SAME_AS,
+};
+const BREADCRUMB_NAMES: Record<string, string> = {
+  "/google-business-profile": "Google Business Profile",
+  "/local-seo": "Local SEO",
+  "/social-media-management": "Social Media Management",
+  "/blog": "Blog",
+  "/case-studies/west-road-farm": "West Road Farm case study",
+  "/privacy": "Privacy Policy",
+  "/terms": "Terms & Conditions",
+  "/refunds": "Refund Policy",
+  "/about": "About",
+  "/contact": "Contact",
+};
+const MONTHLY_OFFER_900 = (name: string) => ({
+  "@type": "Offer",
+  name,
+  price: "900",
+  priceCurrency: "AUD",
+  priceSpecification: {
+    "@type": "UnitPriceSpecification",
+    price: "900",
+    priceCurrency: "AUD",
+    unitText: "MONTH",
+  },
+});
+
+function crumbName(path: string, meta: RouteMeta): string {
+  if (BREADCRUMB_NAMES[path]) return BREADCRUMB_NAMES[path];
+  return meta.title.split(" | ")[0].split(": ")[0].trim();
+}
+
+(function enhanceSchema() {
+  for (const [path, meta] of Object.entries(ROUTE_META)) {
+    const list = meta.jsonLd ? (Array.isArray(meta.jsonLd) ? meta.jsonLd : [meta.jsonLd]) : [];
+    for (const node of list as Array<Record<string, any>>) {
+      const t = node["@type"];
+      if (path === "/" && t === "Organization") {
+        node["@id"] = ORG_ID;
+        node.founder = { ...FOUNDER_REF };
+        continue;
+      }
+      if (node.provider && node.provider["@type"] === "Organization") node.provider = { ...ORG_REF };
+      if (node.publisher && node.publisher["@type"] === "Organization") {
+        node.publisher = { ...ORG_REF, ...(node.publisher.logo ? { logo: node.publisher.logo } : {}) };
+      }
+      if (t === "BlogPosting") {
+        if (path.startsWith("/case-studies/")) node["@type"] = "Article";
+        if (meta.lastmod) node.dateModified = meta.lastmod;
+        node.author = { ...FOUNDER_REF };
+      }
+      if (t === "Service" && !node.offers) {
+        if (path === "/local-seo") node.offers = [MONTHLY_OFFER_900("Local SEO, monthly (from)")];
+        if (path === "/social-media-management") node.offers = [MONTHLY_OFFER_900("Social media management, monthly (from)")];
+      }
+    }
+    if (path !== "/" && !list.some((n: any) => n["@type"] === "BreadcrumbList")) {
+      const items: Array<Record<string, unknown>> = [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_ORIGIN}/` },
+      ];
+      if (path.startsWith("/blog/")) {
+        items.push({ "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_ORIGIN}/blog` });
+      }
+      items.push({ "@type": "ListItem", position: items.length + 1, name: crumbName(path, meta), item: meta.canonical });
+      list.push({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items });
+    }
+    if (list.length) meta.jsonLd = list as Record<string, unknown>[];
+  }
+  const home = ROUTE_META["/"];
+  const homeList = home.jsonLd as Record<string, unknown>[];
+  if (!homeList.some((n: any) => n["@type"] === "WebSite")) {
+    homeList.push({
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": `${SITE_ORIGIN}/#website`,
+      name: "Work360Agency",
+      url: `${SITE_ORIGIN}/`,
+      inLanguage: "en-AU",
+      publisher: { "@id": ORG_ID },
+    });
+  }
+})();
 
 export const NOT_FOUND_META: RouteMeta = {
   path: "/404",
