@@ -264,7 +264,7 @@ export default function LocalSeoPerthArticle() {
             sizes="(max-width: 767px) 100vw, 720px"
           />
           <img
-            src="/assets/urlaubstracker-ZXgGLpUF8cg-unsplash.jpg"
+            src="/assets/urlaubstracker-ZXgGLpUF8cg-unsplash.webp"
             alt="Perth city skyline and Elizabeth Quay"
             className="rwart-hero"
             loading="eager"
