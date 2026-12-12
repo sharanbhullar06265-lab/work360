@@ -36,6 +36,7 @@ const VALID_ROUTES = new Set([
   '/refunds',
   '/about',
   '/contact',
+  '/google-business-profile-reinstatement',
   '/blog',
   '/blog/is-google-business-profile-free',
 ]);

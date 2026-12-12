@@ -21,6 +21,8 @@ import LocalSeoPage from "./LocalSeoPage";
 import SocialMediaManagementPage from "./SocialMediaManagementPage";
 import { PrivacyPolicyPage, TermsConditionsPage, RefundPolicyPage, NotFoundPage } from "./LegalPages";
 import { AboutPage, ContactPage } from "./AboutContactPages";
+import GbpReinstatementPage from "./GbpReinstatementPage";
+import { REINSTATEMENT_FAQ_ITEMS } from "./reinstatementFaq";
 import RwLoader from "./rw/RwLoader.jsx";
 import RwHeader from "./rw/RwHeader.jsx";
 import RwSmooth from "./rw/RwSmooth.jsx";
@@ -266,6 +268,48 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         ],
       },
       makeFaqPageJsonLd(GBP_FAQ_ITEMS),
+    ],
+  },
+  "/google-business-profile-reinstatement": {
+    path: "/google-business-profile-reinstatement",
+    title: "Google Business Profile Reinstatement Help | Work360Agency",
+    description:
+      "Google Business Profile suspended? Free first check, then A$199 one-time appeal help: rules check, fixes, papers list and written appeal. No false promises.",
+    canonical: `${SITE_ORIGIN}/google-business-profile-reinstatement`,
+    ogImage: DEFAULT_OG_IMAGE,
+    ogType: "website",
+    lastmod: "2026-12-12",
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        name: "Google Business Profile Reinstatement Help in Australia",
+        serviceType: "Google Business Profile suspension appeal help",
+        description:
+          "Free first check of a suspended Google Business Profile, then appeal help for A$199 one time: a full rules check, a list of fixes, a list of papers and a written appeal. The owner sends the appeal. No guarantee of reinstatement.",
+        url: `${SITE_ORIGIN}/google-business-profile-reinstatement`,
+        provider: {
+          "@type": "Organization",
+          name: "Work360Agency",
+          url: SITE_ORIGIN,
+        },
+        areaServed: ["Perth, Western Australia", "Australia"],
+        offers: [
+          {
+            "@type": "Offer",
+            name: "Suspended profile check",
+            price: "0",
+            priceCurrency: "AUD",
+          },
+          {
+            "@type": "Offer",
+            name: "Google Business Profile appeal help (one time)",
+            price: "199",
+            priceCurrency: "AUD",
+          },
+        ],
+      },
+      makeFaqPageJsonLd(REINSTATEMENT_FAQ_ITEMS),
     ],
   },
   "/local-seo": {
@@ -687,6 +731,7 @@ const FOUNDER_REF = {
 };
 const BREADCRUMB_NAMES: Record<string, string> = {
   "/google-business-profile": "Google Business Profile",
+  "/google-business-profile-reinstatement": "Google Business Profile reinstatement help",
   "/local-seo": "Local SEO",
   "/social-media-management": "Social Media Management",
   "/blog": "Blog",
@@ -799,6 +844,7 @@ const BLOG_ARTICLE_PATHS = new Set([
   "/refunds",
   "/about",
   "/contact",
+  "/google-business-profile-reinstatement",
 ]);
 
 export default function App({ initialPath }: { initialPath?: string }) {
@@ -1181,6 +1227,10 @@ export default function App({ initialPath }: { initialPath?: string }) {
       ) : currentPath === "/refunds" ? (
         <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
           <RefundPolicyPage />
+        </main>
+      ) : currentPath === "/google-business-profile-reinstatement" ? (
+        <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
+          <GbpReinstatementPage />
         </main>
       ) : currentPath === "/about" ? (
         <main style={{ width: "100%", position: "relative", zIndex: 1 }}>

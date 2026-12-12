@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
 
-const SERVICE_PAGE_CSS = `
+export const SERVICE_PAGE_CSS = `
 .rwart {
   --rw-bone: #EEEEE8;
   --rw-ink: #0D0E10;

@@ -515,7 +515,7 @@ export default function GbpSuspendedArticle() {
           </p>
 
           <p>
-            If you'd like help preparing the appeal, it's A$199, one time. That covers a full rules check, a list of the papers you need, and a written appeal ready for you to send. If you're on our monthly Google profile care, it's included free.
+            If you'd like help preparing the appeal, it's A$199, one time. That covers a full rules check, a list of the papers you need, and a written appeal ready for you to send. If you're on our monthly Google profile care, it's included free. See how our <a href="/google-business-profile-reinstatement">Google Business Profile reinstatement help</a> works.
           </p>
 
           <p>
