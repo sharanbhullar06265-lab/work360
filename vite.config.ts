@@ -34,6 +34,10 @@ const VALID_ROUTES = new Set([
   '/privacy',
   '/terms',
   '/refunds',
+  '/about',
+  '/contact',
+  '/blog',
+  '/blog/is-google-business-profile-free',
 ]);
 
 function devSsrPrerender(): Plugin {

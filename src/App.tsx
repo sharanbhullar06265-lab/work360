@@ -20,6 +20,7 @@ import { GBP_FAQ_ITEMS } from "./gbpFaq";
 import LocalSeoPage from "./LocalSeoPage";
 import SocialMediaManagementPage from "./SocialMediaManagementPage";
 import { PrivacyPolicyPage, TermsConditionsPage, RefundPolicyPage, NotFoundPage } from "./LegalPages";
+import { AboutPage, ContactPage } from "./AboutContactPages";
 import RwLoader from "./rw/RwLoader.jsx";
 import RwHeader from "./rw/RwHeader.jsx";
 import RwSmooth from "./rw/RwSmooth.jsx";
@@ -570,6 +571,73 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       }),
     ],
   },
+  "/about": {
+    path: "/about",
+    title: "About Work360Agency | Founder-Led Digital Marketing",
+    description: "Meet Sharanpreet Singh, founder of Work360Agency. A founder-led, remote agency helping Australian small businesses with Google, local SEO and social media.",
+    canonical: `${SITE_ORIGIN}/about`,
+    ogImage: DEFAULT_OG_IMAGE,
+    ogType: "website",
+    lastmod: "2026-12-12",
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        name: "About Work360Agency",
+        url: `${SITE_ORIGIN}/about`,
+        inLanguage: "en-AU",
+        about: { "@id": `${SITE_ORIGIN}/#organization` },
+        mainEntity: {
+          "@type": "Person",
+          "@id": `${SITE_ORIGIN}/#founder`,
+          name: "Sharanpreet Singh",
+          jobTitle: "Founder",
+          url: `${SITE_ORIGIN}/about`,
+          image: `${SITE_ORIGIN}/assets/founder-sharanpreet-800.webp`,
+          worksFor: { "@id": `${SITE_ORIGIN}/#organization` },
+          homeLocation: { "@type": "Place", name: "Ferozepur, Punjab, India" },
+          knowsAbout: ["Google Business Profile", "Local SEO", "Social media marketing", "Digital marketing"],
+          sameAs: ["https://www.linkedin.com/in/sharanpreet-singh-069378440"],
+        },
+      },
+    ],
+  },
+  "/contact": {
+    path: "/contact",
+    title: "Contact Work360Agency | WhatsApp & Email",
+    description: "Contact Work360Agency on WhatsApp or email. We reply within 24 hours and work every day from 1:30 PM to 6:30 PM Perth time. Ask for a free audit.",
+    canonical: `${SITE_ORIGIN}/contact`,
+    ogImage: DEFAULT_OG_IMAGE,
+    ogType: "website",
+    lastmod: "2026-12-12",
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        name: "Contact Work360Agency",
+        url: `${SITE_ORIGIN}/contact`,
+        inLanguage: "en-AU",
+        about: { "@id": `${SITE_ORIGIN}/#organization` },
+        mainEntity: {
+          "@type": "Organization",
+          "@id": `${SITE_ORIGIN}/#organization`,
+          name: "Work360Agency",
+          url: SITE_ORIGIN,
+          email: "hello@work360agency.com",
+          contactPoint: [
+            {
+              "@type": "ContactPoint",
+              contactType: "customer service",
+              email: "hello@work360agency.com",
+              url: "https://wa.me/918872717771",
+              areaServed: "AU",
+              availableLanguage: "English",
+            },
+          ],
+        },
+      },
+    ],
+  },
   "/privacy": {
     path: "/privacy",
     title: "Privacy Policy | Work360Agency",
@@ -724,6 +792,8 @@ const BLOG_ARTICLE_PATHS = new Set([
   "/privacy",
   "/terms",
   "/refunds",
+  "/about",
+  "/contact",
 ]);
 
 export default function App({ initialPath }: { initialPath?: string }) {
@@ -1048,7 +1118,7 @@ export default function App({ initialPath }: { initialPath?: string }) {
         ctaLabel="Get a free audit"
         ctaLink="/#free-audit"
         followLabel="Follow"
-        links="Home:/, Services:/#services, Google Profile:/google-business-profile, Work:/#work, Pricing:/#pricing, About:/#about, Blog:/blog"
+        links="Home:/, Services:/#services, Google Profile:/google-business-profile, Work:/#work, Pricing:/#pricing, About:/about, Blog:/blog"
         menuLabel="Menu"
         timeLabel="Perth time"
         style={{ width: "100%" }}
@@ -1107,6 +1177,14 @@ export default function App({ initialPath }: { initialPath?: string }) {
         <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
           <RefundPolicyPage />
         </main>
+      ) : currentPath === "/about" ? (
+        <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
+          <AboutPage />
+        </main>
+      ) : currentPath === "/contact" ? (
+        <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
+          <ContactPage />
+        </main>
       ) : currentPath !== "/" ? (
         <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
           <NotFoundPage />
@@ -1127,7 +1205,7 @@ export default function App({ initialPath }: { initialPath?: string }) {
             heading="Get seen by|the *right crowd.*"
             hint="Move to reach · click to launch a campaign"
             navCta="Get a free audit"
-            navLinks="Services:/#services, Google Profile:/google-business-profile, Work:/#work, Pricing:/#pricing, About:/#about, Blog:/blog"
+            navLinks="Services:/#services, Google Profile:/google-business-profile, Work:/#work, Pricing:/#pricing, About:/about, Blog:/blog"
             primary="Get a free audit"
             primaryLink="/#free-audit"
             secondary="See real results"
@@ -1393,7 +1471,7 @@ export default function App({ initialPath }: { initialPath?: string }) {
           button="Get a free audit"
           buttonLink="/#free-audit"
           clockLabel="Perth time"
-          company="About:/#about, Work:/#work, Contact:/#free-audit"
+          company="About:/about, Work:/#work, Contact:/contact"
           companyTitle="Company"
           contactTitle="Contact"
           hint="Move over the name"
