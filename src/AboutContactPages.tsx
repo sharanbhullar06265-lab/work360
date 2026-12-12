@@ -71,6 +71,12 @@ const EXTRA_CSS = `
   margin: 6px 0 0;
 }
 .rwart-body .rwab-row-value a { text-decoration: underline; }
+/* Small screens + touch: the site's button CSS hides the 2nd label line, so on hover/tap the
+   1st line slid away and the button looked empty. Keep the label in place on these pages. */
+@media (max-width: 600px), (hover: none) {
+  .rwart .rw-btn:hover .rw-l1,
+  .rwart .rw-btn:focus-visible .rw-l1 { translate: none; }
+}
 `;
 
 function useTopOnOpen() {
