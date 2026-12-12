@@ -17,6 +17,26 @@ export const REINSTATEMENT_FAQ_ITEMS: Array<{ question: string; answer: string }
       "You send one appeal for the same issue. If Google says no, it may look again, but only if you send new evidence that wasn't in your first appeal.",
   },
   {
+    question: "Will I lose my Google reviews?",
+    answer:
+      "Your reviews stay with your profile while it is suspended, and they usually come back with it if Google reinstates it. If you delete the profile or make a new one, you can lose them.",
+  },
+  {
+    question: "I work from home or go to my customers. Can I still get my profile back?",
+    answer:
+      "Yes, if you meet customers in person. Hide your home address and show the suburbs you serve instead. Online-only businesses can't have a Google Business Profile.",
+  },
+  {
+    question: "Google approved my appeal, but I can't see my profile on Maps. Why?",
+    answer:
+      "It can take a little while for everything to show again after the approval email. Check the status in the Appeals Tool. If it still doesn't show after a few days, send us a screenshot and we'll take a look.",
+  },
+  {
+    question: "Why is it only A$199?",
+    answer:
+      "We're a small, founder-led remote agency, so our costs are low. The fee pays for preparing a strong appeal. We don't charge for a result that only Google controls.",
+  },
+  {
     question: "Can you guarantee my profile comes back?",
     answer:
       "No. Only Google decides. Be careful of anyone who promises reinstatement or calls it risk-free. We help you send the strongest appeal you can.",

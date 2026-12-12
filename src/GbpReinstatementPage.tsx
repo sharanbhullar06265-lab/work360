@@ -7,6 +7,35 @@ import { REINSTATEMENT_FAQ_ITEMS } from "./reinstatementFaq";
 // monthly care clients get their first appeal free, the owner sends the appeal. No guarantees,
 // never "risk-free", no refund-if-not-reinstated promise.
 
+const EXTRA_CSS = `
+.rwrs-stop {
+  margin: 0 0 32px;
+  padding: 20px 22px;
+  border-radius: 14px;
+  background: var(--rw-cloud);
+  border: 1px solid var(--rw-fog);
+  border-left: 4px solid #FF7A1A;
+  font-size: 17px;
+  line-height: 1.6;
+}
+.rwrs-stop p { margin: 0 0 8px; font-weight: 700; }
+.rwrs-stop ul { margin: 0; padding-left: 22px; list-style: disc; }
+.rwrs-stop li { margin-bottom: 6px; }
+.rwrs-tablewrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 0 0 26px;
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 1px var(--rw-fog);
+  background: var(--rw-cloud);
+}
+.rwrs-table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.45; }
+.rwrs-table th, .rwrs-table td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--rw-fog); }
+.rwrs-table tr:last-child td { border-bottom: 0; }
+.rwrs-table th { font-family: "Geist Mono", "Fragment Mono", ui-monospace, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--rw-mut); }
+@media (max-width: 600px) { .rwrs-table { font-size: 15px; } .rwrs-table th, .rwrs-table td { padding: 10px 12px; } }
+`;
+
 function Arrow() {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
@@ -25,7 +54,7 @@ export default function GbpReinstatementPage() {
 
   return (
     <article className="rw rwart">
-      <style dangerouslySetInnerHTML={{ __html: SERVICE_PAGE_CSS }} />
+      <style dangerouslySetInnerHTML={{ __html: SERVICE_PAGE_CSS + EXTRA_CSS }} />
       <div className="rwart-col">
         <a href="/#services" className="rwart-back">
           ← All services
@@ -36,6 +65,16 @@ export default function GbpReinstatementPage() {
         <div className="rwart-short">
           Profile suspended? We check the likely reason for free. If you want help, we prepare your appeal for A$199, one time: a full rules check, the fixes to make, the papers to send and the appeal text. You send it from your own account. Nobody can promise Google will say yes.
         </div>
+
+        <aside className="rwrs-stop" aria-label="Before you appeal">
+          <p>Before you do anything, stop and check:</p>
+          <ul>
+            <li>Don't make a new profile for the same business.</li>
+            <li>Don't keep editing the profile while you wait.</li>
+            <li>Don't send the appeal until your business name and address match your papers.</li>
+            <li>Don't send more than one appeal for the same problem.</li>
+          </ul>
+        </aside>
 
         <div className="rwart-body">
           <h2 id="can-you-get-my-profile-back">Can you get my suspended Google Business Profile back?</h2>
@@ -57,6 +96,49 @@ export default function GbpReinstatementPage() {
             On our monthly Google profile care? Your first appeal is included free. See <a href="/google-business-profile">Google Business Profile management</a>.
           </p>
 
+          <h2 id="which-australian-papers">Which Australian papers can prove my business is real?</h2>
+          <p>
+            Google accepts things like business registration, licences and utility bills. It doesn't name Australian papers, but these usually fit. The name and address on each one should match your profile.
+          </p>
+          <div className="rwrs-tablewrap">
+            <table className="rwrs-table">
+              <thead>
+                <tr>
+                  <th scope="col">Paper</th>
+                  <th scope="col">What it shows</th>
+                  <th scope="col">Common mistake</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>ABN record (ABN Lookup)</td>
+                  <td>Your business is registered</td>
+                  <td>The name on the profile is different from the ABN record</td>
+                </tr>
+                <tr>
+                  <td>Business name registration (ASIC)</td>
+                  <td>The trading name you use</td>
+                  <td>Using a name on Google that isn't registered or on your signage</td>
+                </tr>
+                <tr>
+                  <td>Trade licence</td>
+                  <td>You can legally do the work</td>
+                  <td>An expired licence, or one in a different name</td>
+                </tr>
+                <tr>
+                  <td>Utility bill or lease</td>
+                  <td>Your business is at that address</td>
+                  <td>A bill in your personal name, or at a different address</td>
+                </tr>
+                <tr>
+                  <td>Photos of signage or a branded vehicle</td>
+                  <td>The business exists in the real world</td>
+                  <td>Signage that shows a different name from the profile</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
           <h2 id="how-does-it-work">How does it work?</h2>
           <ol>
             <li><strong>Send us your business name</strong> and, if you can, a screenshot of the Appeals Tool page. Use the free audit form or WhatsApp.</li>
@@ -66,6 +148,13 @@ export default function GbpReinstatementPage() {
             <li><strong>You make the fixes and send the appeal</strong> from the Google account that owns the profile. Only an owner or manager can appeal.</li>
             <li><strong>Google reviews it.</strong> Google says this can take up to 5 business days. Some take longer.</li>
           </ol>
+
+          <h2 id="which-stage-are-you-at">Which stage are you at?</h2>
+          <ul>
+            <li><strong>You haven't appealed yet:</strong> this is the best time to get help, because your first appeal is your best chance.</li>
+            <li><strong>Your first appeal was refused:</strong> Google only looks again if you send new evidence. The free check tells you what was missing and if another try makes sense.</li>
+            <li><strong>Suspended after a video verification:</strong> the video often didn't show enough proof, like signage, tools or stock. If Google offers another video, record a clear one in one take. If not, appeal with matching papers.</li>
+          </ul>
 
           <h2 id="why-was-my-profile-suspended">Why do Google Business Profiles get suspended?</h2>
           <p>Google says it may suspend profiles that don't follow its guidelines. Common reasons for small businesses:</p>
