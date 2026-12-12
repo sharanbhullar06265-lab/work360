@@ -10,23 +10,23 @@ type Props = {
   [key: string]: unknown;
 };
 
-// Card photos (12 Dec 2026, owner's choice): Unsplash License photos served from Unsplash's CDN,
-// farm stall = owner's own West Road Co. photo (self-hosted).
-const U = (id: string) => (w: number) => `https://images.unsplash.com/photo-${id}?w=${w}&q=70&fm=webp&fit=crop&ar=16:9`;
+// Card photos (12 Dec 2026, owner's choice), all self-hosted: 5 Unsplash License photos
+// (Johan Mouchet, Clement Proust, Clark Young, Jason Leung, The Jopwell Collection) + the owner's
+// own West Road Co. farm stall photo.
 const SELF = (base: string) => (w: number) => `${base}-${w}.webp`;
 type Img = { src: (w: number) => string; alt: string };
 
 const ITEMS: { title: string; text: string; img: Img; link?: { href: string; label: string } }[] = [
   {
     title: "Cafes & Restaurants",
-    img: { src: U("1764391836704-8053c8a6e209"), alt: "Cafe counter with staff and customers" },
+    img: { src: SELF("/assets/who-cafe"), alt: "Cafe counter with staff and customers" },
     text: "Show up when people search “cafe near me”.",
     link: { href: "/google-business-profile", label: "Google Business Profile setup and care" },
   },
   {
     title: "Bakeries & Food Businesses",
     text: "Turn your photos and products into orders.",
-    img: { src: U("1704809940297-c8b0fe1c1028"), alt: "Bakery display with bread and biscuits" },
+    img: { src: SELF("/assets/who-bakery"), alt: "Bakery display with bread and biscuits" },
   },
   {
     title: "Farm Stalls",
@@ -37,17 +37,17 @@ const ITEMS: { title: string; text: string; img: Img; link?: { href: string; lab
   {
     title: "Tradies",
     text: "Get calls from people searching for your trade in their area.",
-    img: { src: U("1473621038790-b778b4750efe"), alt: "Tradesman working in a workshop full of tools" },
+    img: { src: SELF("/assets/who-tradie"), alt: "Tradesman working in a workshop full of tools" },
   },
   {
     title: "Salons",
     text: "Fill your booking calendar with local clients.",
-    img: { src: U("1536520002442-39764a41e987"), alt: "Salon with chairs, mirrors and pendant lights" },
+    img: { src: SELF("/assets/who-salon"), alt: "Salon with chairs, mirrors and pendant lights" },
   },
   {
     title: "Professional Services",
     text: "Build trust before the first call.",
-    img: { src: U("1653669487177-d7c8e245f0f2"), alt: "Two people going through documents at a meeting" },
+    img: { src: SELF("/assets/who-office"), alt: "Two people going through documents at a meeting" },
   },
 ];
 
