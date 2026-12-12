@@ -4,7 +4,7 @@ const HOME_TITLE = "Digital Marketing Agency, Perth & Australia | Work360Agency"
 const HOME_DESC =
   "Your Brand. Our 360° Approach. We help small businesses in Australia get found on Google, look great online and get more customers.";
 
-const LEGAL_CSS = `
+export const LEGAL_CSS = `
 .rwart {
   --rw-bone: #EEEEE8;
   --rw-ink: #0D0E10;

@@ -468,7 +468,7 @@ export default function InstagramReelsArticle() {
           <hr className="rwart-hr" />
 
           <p className="rwart-author">
-            Written by Sharanpreet Singh, founder of Work360Agency. He sets up and looks after Google Business Profiles for Australian small businesses, and has completed Google and Meta digital marketing courses.
+            Written by <a href="/about">Sharanpreet Singh</a>, founder of Work360Agency. He sets up and looks after Google Business Profiles for Australian small businesses, and has completed Google and Meta digital marketing courses.
           </p>
 
           <p>

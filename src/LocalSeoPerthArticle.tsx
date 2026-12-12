@@ -264,7 +264,7 @@ export default function LocalSeoPerthArticle() {
             sizes="(max-width: 767px) 100vw, 720px"
           />
           <img
-            src="/assets/urlaubstracker-ZXgGLpUF8cg-unsplash.jpg"
+            src="/assets/urlaubstracker-ZXgGLpUF8cg-unsplash.webp"
             alt="Perth city skyline and Elizabeth Quay"
             className="rwart-hero"
             loading="eager"
@@ -431,7 +431,7 @@ export default function LocalSeoPerthArticle() {
           <hr className="rwart-hr" />
 
           <p className="rwart-author">
-            Written by Sharanpreet Singh, founder of Work360Agency. He sets up and looks after Google Business Profiles for Australian small businesses, and has completed Google and Meta digital marketing courses.
+            Written by <a href="/about">Sharanpreet Singh</a>, founder of Work360Agency. He sets up and looks after Google Business Profiles for Australian small businesses, and has completed Google and Meta digital marketing courses.
           </p>
 
           <p>

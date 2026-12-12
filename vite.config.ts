@@ -34,6 +34,10 @@ const VALID_ROUTES = new Set([
   '/privacy',
   '/terms',
   '/refunds',
+  '/about',
+  '/contact',
+  '/blog',
+  '/blog/is-google-business-profile-free',
 ]);
 
 function devSsrPrerender(): Plugin {
@@ -175,6 +179,10 @@ function devSsrPrerender(): Plugin {
 export default defineConfig(() => {
   return {
     plugins: [react(), tailwindcss(), devSsrPrerender()],
+    build: {
+      // Hashed build files go in /_app/ (cached for a year via public/_headers); public images stay in /assets/.
+      assetsDir: '_app',
+    },
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),

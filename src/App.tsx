@@ -20,6 +20,7 @@ import { GBP_FAQ_ITEMS } from "./gbpFaq";
 import LocalSeoPage from "./LocalSeoPage";
 import SocialMediaManagementPage from "./SocialMediaManagementPage";
 import { PrivacyPolicyPage, TermsConditionsPage, RefundPolicyPage, NotFoundPage } from "./LegalPages";
+import { AboutPage, ContactPage } from "./AboutContactPages";
 import RwLoader from "./rw/RwLoader.jsx";
 import RwHeader from "./rw/RwHeader.jsx";
 import RwSmooth from "./rw/RwSmooth.jsx";
@@ -271,7 +272,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     path: "/local-seo",
     title: "Local SEO Agency for Perth Small Businesses | Work360Agency",
     description:
-      "Local SEO for small businesses in Perth and across Australia. Website fixes, keyword map, Google profile updates, trusted links. From $900/month, no lock-in.",
+      "Local SEO for small businesses in Perth and across Australia. Website fixes, keyword map, Google profile updates, trusted links. From A$900/month, no lock-in.",
     canonical: `${SITE_ORIGIN}/local-seo`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
@@ -282,7 +283,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         "@type": "Service",
         name: "Local SEO for small businesses in Perth and across Australia",
         description:
-          "Local SEO for small businesses in Perth and across Australia. Website fixes, keyword map, Google profile updates and trusted links. From $900 a month, no lock-in.",
+          "Local SEO for small businesses in Perth and across Australia. Website fixes, keyword map, Google profile updates and trusted links. From A$900 a month, no lock-in.",
         url: `${SITE_ORIGIN}/local-seo`,
         provider: {
           "@type": "Organization",
@@ -302,7 +303,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         },
         {
           question: "Do I need a website?",
-          answer: "It helps a lot. We can build one from $999.",
+          answer: "It helps a lot. We can build one from A$999.",
         },
         {
           question: "What happens if I stop?",
@@ -330,7 +331,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     path: "/social-media-management",
     title: "Social Media Management Perth & Australia | Work360Agency",
     description:
-      "Instagram, Facebook and LinkedIn management for small businesses in Perth and across Australia. 8 posts and 4 Reels a month. From $900 a month, no lock-in.",
+      "Instagram, Facebook and LinkedIn management for small businesses in Perth and across Australia. 8 posts and 4 Reels a month. From A$900 a month, no lock-in.",
     canonical: `${SITE_ORIGIN}/social-media-management`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
@@ -341,7 +342,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         "@type": "Service",
         name: "Social media management for small businesses in Perth and across Australia",
         description:
-          "Instagram, Facebook and LinkedIn management for small businesses in Perth and across Australia. 8 posts and 4 Reels a month. From $900 a month, no lock-in.",
+          "Instagram, Facebook and LinkedIn management for small businesses in Perth and across Australia. 8 posts and 4 Reels a month. From A$900 a month, no lock-in.",
         url: `${SITE_ORIGIN}/social-media-management`,
         provider: {
           "@type": "Organization",
@@ -570,10 +571,77 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       }),
     ],
   },
+  "/about": {
+    path: "/about",
+    title: "About Work360Agency | Founder-Led Digital Marketing",
+    description: "Meet Sharanpreet Singh, founder of Work360Agency. A founder-led, remote agency helping Australian small businesses with Google, local SEO and social media.",
+    canonical: `${SITE_ORIGIN}/about`,
+    ogImage: DEFAULT_OG_IMAGE,
+    ogType: "website",
+    lastmod: "2026-12-12",
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        name: "About Work360Agency",
+        url: `${SITE_ORIGIN}/about`,
+        inLanguage: "en-AU",
+        about: { "@id": `${SITE_ORIGIN}/#organization` },
+        mainEntity: {
+          "@type": "Person",
+          "@id": `${SITE_ORIGIN}/#founder`,
+          name: "Sharanpreet Singh",
+          jobTitle: "Founder",
+          url: `${SITE_ORIGIN}/about`,
+          image: `${SITE_ORIGIN}/assets/founder-sharanpreet-800.webp`,
+          worksFor: { "@id": `${SITE_ORIGIN}/#organization` },
+          homeLocation: { "@type": "Place", name: "Ferozepur, Punjab, India" },
+          knowsAbout: ["Google Business Profile", "Local SEO", "Social media marketing", "Digital marketing"],
+          sameAs: ["https://www.linkedin.com/in/sharanpreet-singh-069378440"],
+        },
+      },
+    ],
+  },
+  "/contact": {
+    path: "/contact",
+    title: "Contact Work360Agency | WhatsApp & Email",
+    description: "Contact Work360Agency on WhatsApp or email. We reply within 24 hours and work every day from 1:30 PM to 6:30 PM Perth time. Ask for a free audit.",
+    canonical: `${SITE_ORIGIN}/contact`,
+    ogImage: DEFAULT_OG_IMAGE,
+    ogType: "website",
+    lastmod: "2026-12-12",
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        name: "Contact Work360Agency",
+        url: `${SITE_ORIGIN}/contact`,
+        inLanguage: "en-AU",
+        about: { "@id": `${SITE_ORIGIN}/#organization` },
+        mainEntity: {
+          "@type": "Organization",
+          "@id": `${SITE_ORIGIN}/#organization`,
+          name: "Work360Agency",
+          url: SITE_ORIGIN,
+          email: "hello@work360agency.com",
+          contactPoint: [
+            {
+              "@type": "ContactPoint",
+              contactType: "customer service",
+              email: "hello@work360agency.com",
+              url: "https://wa.me/918872717771",
+              areaServed: "AU",
+              availableLanguage: "English",
+            },
+          ],
+        },
+      },
+    ],
+  },
   "/privacy": {
     path: "/privacy",
     title: "Privacy Policy | Work360Agency",
-    description: "How Work360Agency collects, uses and protects your information.",
+    description: "How Work360Agency collects, uses and protects your information, which tools we use, and how to ask us to see, change or delete your data.",
     canonical: `${SITE_ORIGIN}/privacy`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
@@ -582,7 +650,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   "/terms": {
     path: "/terms",
     title: "Terms & Conditions | Work360Agency",
-    description: "The terms for using the Work360Agency website and services.",
+    description: "The terms for using the Work360Agency website and services: how we work, payment in AUD, 30 days notice to cancel, and ad accounts that stay yours.",
     canonical: `${SITE_ORIGIN}/terms`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
@@ -591,13 +659,107 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   "/refunds": {
     path: "/refunds",
     title: "Refund Policy | Work360Agency",
-    description: "When Work360Agency gives refunds for monthly services and projects.",
+    description: "When Work360Agency gives refunds for monthly services and one-off projects, how to ask for one, and how long it takes. Plain English, no fine print.",
     canonical: `${SITE_ORIGIN}/refunds`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-12-11",
+    lastmod: "2026-11-20",
   },
 };
+
+// ---- Schema extras (12 Dec 2026): one Organization/Person entity graph by @id, breadcrumbs on
+// every inner page, dateModified + author details on articles, AUD offers on service pages.
+const ORG_ID = `${SITE_ORIGIN}/#organization`;
+const FOUNDER_ID = `${SITE_ORIGIN}/#founder`;
+const FOUNDER_SAME_AS = ["https://www.linkedin.com/in/sharanpreet-singh-069378440"];
+const ORG_REF = { "@type": "Organization", "@id": ORG_ID, name: "Work360Agency", url: SITE_ORIGIN };
+const FOUNDER_REF = {
+  "@type": "Person",
+  "@id": FOUNDER_ID,
+  name: "Sharanpreet Singh",
+  url: `${SITE_ORIGIN}/about`,
+  sameAs: FOUNDER_SAME_AS,
+};
+const BREADCRUMB_NAMES: Record<string, string> = {
+  "/google-business-profile": "Google Business Profile",
+  "/local-seo": "Local SEO",
+  "/social-media-management": "Social Media Management",
+  "/blog": "Blog",
+  "/case-studies/west-road-farm": "West Road Farm case study",
+  "/privacy": "Privacy Policy",
+  "/terms": "Terms & Conditions",
+  "/refunds": "Refund Policy",
+  "/about": "About",
+  "/contact": "Contact",
+};
+const MONTHLY_OFFER_900 = (name: string) => ({
+  "@type": "Offer",
+  name,
+  price: "900",
+  priceCurrency: "AUD",
+  priceSpecification: {
+    "@type": "UnitPriceSpecification",
+    price: "900",
+    priceCurrency: "AUD",
+    unitText: "MONTH",
+  },
+});
+
+function crumbName(path: string, meta: RouteMeta): string {
+  if (BREADCRUMB_NAMES[path]) return BREADCRUMB_NAMES[path];
+  return meta.title.split(" | ")[0].split(": ")[0].trim();
+}
+
+(function enhanceSchema() {
+  for (const [path, meta] of Object.entries(ROUTE_META)) {
+    const list = meta.jsonLd ? (Array.isArray(meta.jsonLd) ? meta.jsonLd : [meta.jsonLd]) : [];
+    for (const node of list as Array<Record<string, any>>) {
+      const t = node["@type"];
+      if (path === "/" && t === "Organization") {
+        node["@id"] = ORG_ID;
+        node.founder = { ...FOUNDER_REF };
+        continue;
+      }
+      if (node.provider && node.provider["@type"] === "Organization") node.provider = { ...ORG_REF };
+      if (node.publisher && node.publisher["@type"] === "Organization") {
+        node.publisher = { ...ORG_REF, ...(node.publisher.logo ? { logo: node.publisher.logo } : {}) };
+      }
+      if (t === "BlogPosting") {
+        if (path.startsWith("/case-studies/")) node["@type"] = "Article";
+        if (meta.lastmod) node.dateModified = meta.lastmod;
+        node.author = { ...FOUNDER_REF };
+      }
+      if (t === "Service" && !node.offers) {
+        if (path === "/local-seo") node.offers = [MONTHLY_OFFER_900("Local SEO, monthly (from)")];
+        if (path === "/social-media-management") node.offers = [MONTHLY_OFFER_900("Social media management, monthly (from)")];
+      }
+    }
+    if (path !== "/" && !list.some((n: any) => n["@type"] === "BreadcrumbList")) {
+      const items: Array<Record<string, unknown>> = [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_ORIGIN}/` },
+      ];
+      if (path.startsWith("/blog/")) {
+        items.push({ "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_ORIGIN}/blog` });
+      }
+      items.push({ "@type": "ListItem", position: items.length + 1, name: crumbName(path, meta), item: meta.canonical });
+      list.push({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items });
+    }
+    if (list.length) meta.jsonLd = list as Record<string, unknown>[];
+  }
+  const home = ROUTE_META["/"];
+  const homeList = home.jsonLd as Record<string, unknown>[];
+  if (!homeList.some((n: any) => n["@type"] === "WebSite")) {
+    homeList.push({
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": `${SITE_ORIGIN}/#website`,
+      name: "Work360Agency",
+      url: `${SITE_ORIGIN}/`,
+      inLanguage: "en-AU",
+      publisher: { "@id": ORG_ID },
+    });
+  }
+})();
 
 export const NOT_FOUND_META: RouteMeta = {
   path: "/404",
@@ -630,6 +792,8 @@ const BLOG_ARTICLE_PATHS = new Set([
   "/privacy",
   "/terms",
   "/refunds",
+  "/about",
+  "/contact",
 ]);
 
 export default function App({ initialPath }: { initialPath?: string }) {
@@ -954,7 +1118,7 @@ export default function App({ initialPath }: { initialPath?: string }) {
         ctaLabel="Get a free audit"
         ctaLink="/#free-audit"
         followLabel="Follow"
-        links="Home:/, Services:/#services, Google Profile:/google-business-profile, Work:/#work, Pricing:/#pricing, About:/#about, Blog:/blog"
+        links="Home:/, Services:/#services, Google Profile:/google-business-profile, Work:/#work, Pricing:/#pricing, About:/about, Blog:/blog"
         menuLabel="Menu"
         timeLabel="Perth time"
         style={{ width: "100%" }}
@@ -1013,6 +1177,14 @@ export default function App({ initialPath }: { initialPath?: string }) {
         <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
           <RefundPolicyPage />
         </main>
+      ) : currentPath === "/about" ? (
+        <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
+          <AboutPage />
+        </main>
+      ) : currentPath === "/contact" ? (
+        <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
+          <ContactPage />
+        </main>
       ) : currentPath !== "/" ? (
         <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
           <NotFoundPage />
@@ -1033,7 +1205,7 @@ export default function App({ initialPath }: { initialPath?: string }) {
             heading="Get seen by|the *right crowd.*"
             hint="Move to reach · click to launch a campaign"
             navCta="Get a free audit"
-            navLinks="Services:/#services, Google Profile:/google-business-profile, Work:/#work, Pricing:/#pricing, About:/#about, Blog:/blog"
+            navLinks="Services:/#services, Google Profile:/google-business-profile, Work:/#work, Pricing:/#pricing, About:/about, Blog:/blog"
             primary="Get a free audit"
             primaryLink="/#free-audit"
             secondary="See real results"
@@ -1299,7 +1471,7 @@ export default function App({ initialPath }: { initialPath?: string }) {
           button="Get a free audit"
           buttonLink="/#free-audit"
           clockLabel="Perth time"
-          company="About:/#about, Work:/#work, Contact:/#free-audit"
+          company="About:/about, Work:/#work, Contact:/contact"
           companyTitle="Company"
           contactTitle="Contact"
           hint="Move over the name"

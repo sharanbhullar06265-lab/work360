@@ -489,7 +489,7 @@ export default function WestRoadFarmCaseStudy() {
           <hr className="rwart-hr" />
 
           <p className="rwart-author">
-            Shared with permission from West Road Farm. Written by Sharanpreet Singh, founder of Work360Agency.
+            Shared with permission from West Road Farm. Written by <a href="/about">Sharanpreet Singh</a>, founder of Work360Agency.
           </p>
 
           <p className="rwart-note">

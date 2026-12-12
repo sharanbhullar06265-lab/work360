@@ -3,12 +3,31 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4PQCWPHE3D"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-4PQCWPHE3D');
+      // Speed (12 Dec 2026): load Google Analytics after the page is ready, on the first tap,
+      // scroll or key press, or 3 seconds after load, whichever comes first. Hits made before
+      // that wait in dataLayer and are sent when the script arrives.
+      (function () {
+        var done = false;
+        var evs = ["pointerdown", "keydown", "touchstart", "scroll"];
+        function loadGa() {
+          if (done) return;
+          done = true;
+          evs.forEach(function (e) { window.removeEventListener(e, loadGa, { passive: true }); });
+          var s = document.createElement("script");
+          s.async = true;
+          s.src = "https://www.googletagmanager.com/gtag/js?id=G-4PQCWPHE3D";
+          document.head.appendChild(s);
+        }
+        evs.forEach(function (e) { window.addEventListener(e, loadGa, { passive: true, once: true }); });
+        function later() { setTimeout(loadGa, 3000); }
+        if (document.readyState === "complete") later();
+        else window.addEventListener("load", later, { once: true });
+      })();
     </script>
     <title>Digital Marketing Agency, Perth & Australia | Work360Agency</title>
     <meta
