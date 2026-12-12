@@ -193,12 +193,59 @@ export default function LocalSeoPage() {
             <li><strong>Week 4:</strong> your first improved or new page, and your first report.</li>
           </ol>
 
+          <h2 id="what-does-a-normal-month-look-like">What does a normal month of local SEO look like?</h2>
+          <p>After the first 30 days, most months follow the same simple rhythm:</p>
+          <ul>
+            <li><strong>Every week:</strong> a new post on your Google Business Profile, replies to new reviews, and a quick check that your profile details are still right.</li>
+            <li><strong>Early in the month:</strong> we check your rankings and what people searched to find you, then pick the one page that will help most.</li>
+            <li><strong>Middle of the month:</strong> we write or improve that page, fix the next website problems on the list, and add or fix 5 directory listings.</li>
+            <li><strong>End of the month:</strong> your report by email. It shows what we did, what changed, and what we plan next, in plain English.</li>
+          </ul>
+          <p>
+            If something urgent comes up, like a wrong phone number on Google or a bad review, message us and we deal with it in our next working hours. You don't have to wait for the next month.
+          </p>
+
           <h2 id="what-results-have-we-seen">What results have we seen?</h2>
           <p>
             West Road Farm, a farm stall in Western Australia: In September 2026, our first full month of work, 1,653 people viewed the profile and there were 98 profile interactions (calls, directions, website clicks and messages).
           </p>
           <p>
             Before we started, in June 2026, the profile had 49 views. Read the <a href="/case-studies/west-road-farm">full West Road Farm case study</a>.
+          </p>
+          <div className="rwart-short">
+            <p>
+              "We run West Road Farm, an organic farm stall in the Swan Valley, Perth. Sharanpreet from Work360Agency took over our Google Business Profile in August and set it up properly. Our profile views on Google went from 49 in June to 1,653 in September. Locals now find us much more easily on Google Maps."
+            </p>
+            <p>
+              West Road Farm, 5-star review on <a href="https://www.trustpilot.com/review/work360agency.com" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+            </p>
+          </div>
+          <p>
+            This is one business, and results depend on your area and your competition. We show you the real reports, not just the good numbers.
+          </p>
+
+          <h2 id="local-seo-and-google-ai-answers">Will local SEO help me show up in Google's AI answers?</h2>
+          <p>
+            It can help, but nobody can promise it. Google's AI answers, like AI Overviews, are built from the same web pages and listings that normal search uses. So the work that helps you rank also gives the AI clear facts it can trust.
+          </p>
+          <p>That's why we focus on:</p>
+          <ul>
+            <li><strong>Clear facts:</strong> your services, suburbs, hours and prices written in plain words on your website and Google profile.</li>
+            <li><strong>The same details everywhere:</strong> your business name, address and phone the same on every site.</li>
+            <li><strong>Pages that answer real questions:</strong> the questions customers actually ask, with the answer straight under the heading.</li>
+            <li><strong>Honest reviews:</strong> real customers in their own words.</li>
+          </ul>
+
+          <h2 id="what-we-never-do">What local SEO work do we never do?</h2>
+          <ul>
+            <li>Fake reviews, paid reviews, or telling customers what to write.</li>
+            <li>Fake addresses or virtual offices to get on Google Maps.</li>
+            <li>Bought links or link networks.</li>
+            <li>Stuffing keywords into your business name.</li>
+            <li>Copy-paste suburb pages where only the suburb name changes.</li>
+          </ul>
+          <p>
+            These shortcuts can work for a while, then get your profile suspended or your site pushed down. If that has already happened to you, read <a href="/blog/google-business-profile-suspended">what to do when your Google Business Profile is suspended</a>.
           </p>
 
           <h2 id="how-to-choose-an-seo-company-in-perth">How do you choose the best SEO company in Perth?</h2>
@@ -255,6 +302,11 @@ export default function LocalSeoPage() {
           <p>
             <strong className="rwart-faq-q">Do I need a shopfront in Perth to show on Google Maps?</strong>
             No. If you travel to your customers, like most tradies, you can hide your address and show the suburbs you serve. You do need to meet customers in person. Online-only businesses can't have a Google profile.
+          </p>
+
+          <p>
+            <strong className="rwart-faq-q">How many suburb pages should my website have?</strong>
+            Only one for each area you really serve, and only if you have something real to say, like jobs you did there. Pages that just swap the suburb name can hurt you.
           </p>
 
           <p>

@@ -276,7 +276,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/local-seo`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
-    lastmod: "2026-12-11",
+    lastmod: "2026-12-12",
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -318,6 +318,11 @@ export const ROUTE_META: Record<string, RouteMeta> = {
           question: "Do I need a shopfront in Perth to show on Google Maps?",
           answer:
             "No. If you travel to your customers, like most tradies, you can hide your address and show the suburbs you serve. You do need to meet customers in person. Online-only businesses can't have a Google profile.",
+        },
+        {
+          question: "How many suburb pages should my website have?",
+          answer:
+            "Only one for each area you really serve, and only if you have something real to say, like jobs you did there. Pages that just swap the suburb name can hurt you.",
         },
         {
           question: "Do you have an office in Perth?",
