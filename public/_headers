@@ -1,15 +1,9 @@
-# Hashed build files (file name changes on every build): cache 1 year
-/assets/*.js
-  Cache-Control: public, max-age=31536000, immutable
-/assets/*.css
+# Hashed build files (Vite assetsDir "_app"; names change on every build): cache 1 year
+/_app/*
   Cache-Control: public, max-age=31536000, immutable
 
-# Images (names don't change automatically): cache 7 days
-/assets/*.webp
-  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
-/assets/*.jpg
-  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
-/assets/*.png
+# Public images (names don't change automatically): cache 7 days
+/assets/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 
 # Security headers on every page
