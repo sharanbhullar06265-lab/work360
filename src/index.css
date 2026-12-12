@@ -40,3 +40,13 @@ html, body, #root {
 [data-off] *::after {
   animation-play-state: paused !important;
 }
+
+/* Inner pages (blogs, service pages, case study, about, contact, legal): on small screens and
+   touch, the site's button CSS hides the 2nd label line, so on hover/tap the 1st line slid away
+   and the button looked empty. Keep the label in place. Homepage buttons are not affected. */
+@media (max-width: 600px), (hover: none) {
+  .rwart .rw-btn:hover .rw-l1,
+  .rwart .rw-btn:focus-visible .rw-l1 {
+    translate: none;
+  }
+}
