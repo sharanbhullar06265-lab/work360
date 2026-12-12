@@ -91,6 +91,7 @@ export default function GbpReinstatementPage() {
             <li><strong>A list of fixes:</strong> exactly what to change, and just as important, what not to touch. Random changes can make things worse.</li>
             <li><strong>A list of papers:</strong> the documents that fit your business and match your name and address, like your ABN record, ASIC business name record, a utility bill or photos of your signage.</li>
             <li><strong>Your appeal, written:</strong> a short, calm explanation ready to paste into Google's Appeals Tool.</li>
+            <li><strong>Help with a second try:</strong> if Google refuses the first appeal, we help you find the new evidence and write the follow-up, at no extra cost.</li>
           </ul>
           <p>
             On our monthly Google profile care? Your first appeal is included free. See <a href="/google-business-profile">Google Business Profile management</a>.
@@ -177,7 +178,7 @@ export default function GbpReinstatementPage() {
 
           <h2 id="what-if-google-says-no">What if Google says no?</h2>
           <p>
-            If the status shows Not Approved, Google will only look again if you send new evidence that wasn't in the first appeal, like a utility bill you didn't send or a photo of your signage. We tell you honestly if we think another try has a real chance.
+            If the status shows Not Approved, Google will only look again if you send new evidence that wasn't in the first appeal, like a utility bill you didn't send or a photo of your signage. We tell you honestly if we think another try has a real chance. If you paid for our appeal help, this second try is included.
           </p>
 
           <h2 id="what-we-wont-do">What won't we do?</h2>

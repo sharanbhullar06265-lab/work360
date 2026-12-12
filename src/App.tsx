@@ -286,7 +286,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         name: "Google Business Profile Reinstatement Help in Australia",
         serviceType: "Google Business Profile suspension appeal help",
         description:
-          "Free first check of a suspended Google Business Profile, then appeal help for A$199 one time: a full rules check, a list of fixes, a list of papers and a written appeal. The owner sends the appeal. No guarantee of reinstatement.",
+          "Free first check of a suspended Google Business Profile, then appeal help for A$199 one time: a full rules check, a list of fixes, a list of papers, a written appeal and help with a second try if the first is refused. The owner sends the appeal. No guarantee of reinstatement.",
         url: `${SITE_ORIGIN}/google-business-profile-reinstatement`,
         provider: {
           "@type": "Organization",
