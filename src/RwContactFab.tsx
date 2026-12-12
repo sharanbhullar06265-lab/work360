@@ -48,7 +48,6 @@ const CSS = `
 .rwfab-opt svg{width:22px;height:22px;flex:none}
 .rwfab-opt small{display:block;opacity:.65;font-size:12px;margin-top:2px}
 @media (max-width:767px){.rwfab{right:12px}.rwfab-btn{height:48px;padding:0 16px 0 14px;font-size:14px}}
-@media (max-width:767px){.rwft{padding-bottom:calc(28px + 72px + env(safe-area-inset-bottom,0px))!important}}
 @media print{.rwfab{display:none}}
 `;
 

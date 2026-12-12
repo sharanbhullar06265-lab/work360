@@ -92,7 +92,7 @@ export const CMS_ROWS: CmsRowData[] = [
     "f16": "",
     "n1": "3",
     "n2": "0",
-    "img": "/assets/urlaubstracker-ZXgGLpUF8cg-unsplash.webp",
+    "img": "/assets/urlaubstracker-ZXgGLpUF8cg-unsplash.jpg",
     "img2": ""
   },
   {
