@@ -271,7 +271,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     path: "/local-seo",
     title: "Local SEO Agency for Perth Small Businesses | Work360Agency",
     description:
-      "Local SEO for small businesses in Perth and across Australia. Website fixes, keyword map, Google profile updates, trusted links. From $900/month, no lock-in.",
+      "Local SEO for small businesses in Perth and across Australia. Website fixes, keyword map, Google profile updates, trusted links. From A$900/month, no lock-in.",
     canonical: `${SITE_ORIGIN}/local-seo`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
@@ -282,7 +282,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         "@type": "Service",
         name: "Local SEO for small businesses in Perth and across Australia",
         description:
-          "Local SEO for small businesses in Perth and across Australia. Website fixes, keyword map, Google profile updates and trusted links. From $900 a month, no lock-in.",
+          "Local SEO for small businesses in Perth and across Australia. Website fixes, keyword map, Google profile updates and trusted links. From A$900 a month, no lock-in.",
         url: `${SITE_ORIGIN}/local-seo`,
         provider: {
           "@type": "Organization",
@@ -302,7 +302,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         },
         {
           question: "Do I need a website?",
-          answer: "It helps a lot. We can build one from $999.",
+          answer: "It helps a lot. We can build one from A$999.",
         },
         {
           question: "What happens if I stop?",
@@ -330,7 +330,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     path: "/social-media-management",
     title: "Social Media Management Perth & Australia | Work360Agency",
     description:
-      "Instagram, Facebook and LinkedIn management for small businesses in Perth and across Australia. 8 posts and 4 Reels a month. From $900 a month, no lock-in.",
+      "Instagram, Facebook and LinkedIn management for small businesses in Perth and across Australia. 8 posts and 4 Reels a month. From A$900 a month, no lock-in.",
     canonical: `${SITE_ORIGIN}/social-media-management`,
     ogImage: DEFAULT_OG_IMAGE,
     ogType: "website",
@@ -341,7 +341,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
         "@type": "Service",
         name: "Social media management for small businesses in Perth and across Australia",
         description:
-          "Instagram, Facebook and LinkedIn management for small businesses in Perth and across Australia. 8 posts and 4 Reels a month. From $900 a month, no lock-in.",
+          "Instagram, Facebook and LinkedIn management for small businesses in Perth and across Australia. 8 posts and 4 Reels a month. From A$900 a month, no lock-in.",
         url: `${SITE_ORIGIN}/social-media-management`,
         provider: {
           "@type": "Organization",

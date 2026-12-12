@@ -146,7 +146,7 @@ export default function LocalSeoPage() {
         </h1>
 
         <div className="rwart-short">
-          We help small businesses show up when people nearby search on Google. We fix your website and Google profile, find the words your customers search, and build trusted links. From $900 a month, no lock-in.
+          We help small businesses show up when people nearby search on Google. We fix your website and Google profile, find the words your customers search, and build trusted links. From A$900 a month, no lock-in.
         </div>
 
         <div className="rwart-body">
@@ -174,7 +174,7 @@ export default function LocalSeoPage() {
             We can help businesses anywhere in Perth and WA, from Joondalup to Rockingham and Mandurah. Whether you're a tradie in Wangara, a cafe in Fremantle or a clinic in Joondalup, the job is the same: make sure Google knows exactly what you do and which suburbs you serve, then give it reasons to trust you over the business down the road.
           </p>
 
-          <h2 id="what-do-you-get-each-month">What do you get each month? (from $900 a month)</h2>
+          <h2 id="what-do-you-get-each-month">What do you get each month? (from A$900 a month)</h2>
           <p>Everything in our Google Business Profile plan, plus SEO work on your website and listings:</p>
           <ul>
             <li><strong>Google Business Profile:</strong> one post every week, a reply to every review within 2 working days, and the photos you send us uploaded.</li>
@@ -239,7 +239,7 @@ export default function LocalSeoPage() {
 
           <p>
             <strong className="rwart-faq-q">Do I need a website?</strong>
-            It helps a lot. We can build one from $999.
+            It helps a lot. We can build one from A$999.
           </p>
 
           <p>
