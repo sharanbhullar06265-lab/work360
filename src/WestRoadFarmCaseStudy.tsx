@@ -449,7 +449,6 @@ export default function WestRoadFarmCaseStudy() {
             <li>87% of profile views came from phones, mostly on Google Maps.</li>
             <li>The 774 interactions were 427 direction requests, 297 website clicks, 40 calls and 10 chat clicks.</li>
             <li>Monthly interactions were low in August, rose in September and were highest in October 2026.</li>
-            <li>For about a month from November 2026, new posts were paused at the farm's request.</li>
           </ul>
 
           <p className="rwart-note">Interactions are calls, direction requests, website clicks and messages from the Google profile.</p>
