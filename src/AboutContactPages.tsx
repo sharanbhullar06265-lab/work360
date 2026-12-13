@@ -156,7 +156,7 @@ export function AboutPage() {
         <div className="rwart-body">
           <p>
             Hi, I&apos;m Sharanpreet. I started Work360Agency in 2026 to help small businesses in Australia get found
-            on Google, look good online and get more customers.
+            on Google and turn that into more customers.
           </p>
 
           <h2>Who runs Work360Agency?</h2>

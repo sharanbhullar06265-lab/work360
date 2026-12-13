@@ -221,20 +221,14 @@ export default function LocalSeoPage() {
             </p>
           </div>
           <p>
-            This is one business, and results depend on your area and your competition. We show you the real reports, not just the good numbers.
+            This is one business, and results depend on your area and your competition. Our reports show every number, including the months that go down.
           </p>
 
           <h2 id="local-seo-and-google-ai-answers">Will local SEO help me show up in Google's AI answers?</h2>
           <p>
             It can help, but nobody can promise it. Google's AI answers, like AI Overviews, are built from the same web pages and listings that normal search uses. So the work that helps you rank also gives the AI clear facts it can trust.
           </p>
-          <p>That's why we focus on:</p>
-          <ul>
-            <li><strong>Clear facts:</strong> your services, suburbs, hours and prices written in plain words on your website and Google profile.</li>
-            <li><strong>The same details everywhere:</strong> your business name, address and phone the same on every site.</li>
-            <li><strong>Pages that answer real questions:</strong> the questions customers actually ask, with the answer straight under the heading.</li>
-            <li><strong>Honest reviews:</strong> real customers in their own words.</li>
-          </ul>
+          <p>So we write your services, suburbs, hours and prices in plain words on your website and Google profile, keep your name, address and phone the same on every site, and answer the questions customers really ask, with the answer straight under the heading. Honest reviews from real customers help too.</p>
 
           <h2 id="what-we-never-do">What local SEO work do we never do?</h2>
           <ul>

@@ -82,16 +82,16 @@ export default function GbpReinstatementPage() {
             Often, yes, if the problem gets fixed and the appeal has good proof. But only Google decides, and not every case ends well. Anyone who promises reinstatement, or calls it risk-free, is guessing.
           </p>
           <p>
-            What we can do is make sure your one appeal is as strong as possible. Google says you can submit an appeal only once for the same issue, and it only looks again if you send new evidence. So it pays to get it right the first time.
+            We help you make your one appeal as strong as possible. Google says you can submit an appeal only once for the same issue, and it only looks again if you send new evidence.
           </p>
 
           <h2 id="what-do-you-get-for-a199">What do you get for A$199?</h2>
           <ul>
-            <li><strong>A full rules check:</strong> we compare your profile with Google's guidelines line by line and find the most likely reason for the suspension.</li>
-            <li><strong>A list of fixes:</strong> exactly what to change, and just as important, what not to touch. Random changes can make things worse.</li>
-            <li><strong>A list of papers:</strong> the documents that fit your business and match your name and address, like your ABN record, ASIC business name record, a utility bill or photos of your signage.</li>
-            <li><strong>Your appeal, written:</strong> a short, calm explanation ready to paste into Google's Appeals Tool.</li>
-            <li><strong>Help with a second try:</strong> if Google refuses the first appeal, we help you find the new evidence and write the follow-up, at no extra cost.</li>
+            <li>We compare your profile with Google's guidelines line by line and find the most likely reason for the suspension.</li>
+            <li>We list exactly what to change, and what to leave alone. Random changes can make things worse.</li>
+            <li>We list the papers that fit your business and match your name and address, like your ABN record, ASIC business name record, a utility bill or photos of your signage.</li>
+            <li>We write your appeal: a short, calm explanation ready to paste into Google's Appeals Tool.</li>
+            <li>If Google refuses the first appeal, we help you find new evidence and write the follow-up, at no extra cost.</li>
           </ul>
           <p>
             On our monthly Google profile care? Your first appeal is included free. See <a href="/google-business-profile">Google Business Profile management</a>.
@@ -142,12 +142,12 @@ export default function GbpReinstatementPage() {
 
           <h2 id="how-does-it-work">How does it work?</h2>
           <ol>
-            <li><strong>Send us your business name</strong> and, if you can, a screenshot of the Appeals Tool page. Use the free audit form or WhatsApp.</li>
-            <li><strong>Free check:</strong> we tell you the likely reason and whether an appeal makes sense.</li>
-            <li><strong>If you want our help,</strong> you pay A$199 by bank transfer in AUD.</li>
-            <li><strong>We send you</strong> the fixes, the papers list and the appeal text.</li>
-            <li><strong>You make the fixes and send the appeal</strong> from the Google account that owns the profile. Only an owner or manager can appeal.</li>
-            <li><strong>Google reviews it.</strong> Google says this can take up to 5 business days. Some take longer.</li>
+            <li>Send us your business name and, if you can, a screenshot of the Appeals Tool page. Use the free audit form or WhatsApp.</li>
+            <li>We check it for free and tell you the likely reason and whether an appeal makes sense.</li>
+            <li>If you want our help, you pay A$199 by bank transfer in AUD.</li>
+            <li>We send you the fixes, the papers list and the appeal text.</li>
+            <li>You make the fixes and send the appeal from the Google account that owns the profile. Only an owner or manager can appeal.</li>
+            <li>Google reviews it. Google says this can take up to 5 business days, and some take longer.</li>
           </ol>
 
           <h2 id="which-stage-are-you-at">Which stage are you at?</h2>
