@@ -427,6 +427,11 @@ export default function WestRoadFarmCaseStudy() {
                 <td>4,156</td>
                 <td>610</td>
               </tr>
+              <tr>
+                <td>August to mid-December 2026 (report taken 12 December 2026)</td>
+                <td>6,864</td>
+                <td>774</td>
+              </tr>
             </tbody>
           </table>
 
@@ -436,6 +441,13 @@ export default function WestRoadFarmCaseStudy() {
             <li>83% of profile views came from phones.</li>
             <li>Google Maps was the biggest source of views.</li>
             <li>People found the farm by searching words like "grocery store" and "farm".</li>
+          </ul>
+
+          <p>From August to mid-December 2026:</p>
+          <ul>
+            <li>1,490 searches showed the profile in Google results.</li>
+            <li>87% of profile views came from phones, mostly on Google Maps.</li>
+            <li>Monthly interactions were low in August, rose in September and were highest in October 2026.</li>
           </ul>
 
           <p className="rwart-note">Interactions are calls, direction requests, website clicks and messages from the Google profile.</p>
@@ -455,6 +467,14 @@ export default function WestRoadFarmCaseStudy() {
           <figure className="rwart-fig">
             <img src="/assets/case-wrf/gbp-views-aug-sep-2026.webp" alt="Google Business Profile report for August to September 2026 showing 2,209 profile views" loading="lazy" decoding="async" />
             <figcaption>August to September 2026: 2,209 profile views.</figcaption>
+          </figure>
+          <figure className="rwart-fig">
+            <img src="/assets/case-wrf/gbp-interactions-aug-dec-2026.webp" alt="Google Business Profile report for August to December 2026 showing 774 profile interactions, highest in October" loading="lazy" decoding="async" />
+            <figcaption>August to mid-December 2026: 774 profile interactions. December shows only 12 days.</figcaption>
+          </figure>
+          <figure className="rwart-fig">
+            <img src="/assets/case-wrf/gbp-views-aug-dec-2026.webp" alt="Google Business Profile report for August to December 2026 showing 6,864 profile views by platform and device" loading="lazy" decoding="async" />
+            <figcaption>August to mid-December 2026: 6,864 profile views.</figcaption>
           </figure>
 
           <h2 id="owner-feedback">What the Khehra family reported</h2>

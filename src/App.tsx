@@ -608,7 +608,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     canonical: `${SITE_ORIGIN}/case-studies/west-road-farm`,
     ogImage: `${SITE_ORIGIN}/assets/og/og-west-road-farm.jpg`,
     ogType: "article",
-    lastmod: "2026-12-11",
+    lastmod: "2026-12-13",
     jsonLd: [
       makeBlogPostingJsonLd({
         headline: "West Road Farm, Swan Valley: Google Profile Views from 49 to 1,653",
