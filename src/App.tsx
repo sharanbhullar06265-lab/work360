@@ -10,6 +10,8 @@ import InstagramReelsArticle from "./InstagramReelsArticle";
 import FacebookAdsArticle from "./FacebookAdsArticle";
 import GbpSuspendedArticle from "./GbpSuspendedArticle";
 import GbpFreeArticle from "./GbpFreeArticle";
+import TradiesSeoArticle from "./TradiesSeoArticle";
+import { TRADIES_SEO_FAQ } from "./tradiesSeoFaq";
 import BlogIndexPage from "./BlogIndexPage";
 import WestRoadFarmCaseStudy from "./WestRoadFarmCaseStudy";
 import RwWhoWeHelp from "./RwWhoWeHelp";
@@ -578,6 +580,28 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       makeFaqPageJsonLd(GBP_SUSPENDED_FAQ),
     ],
   },
+  "/blog/seo-for-tradies-perth": {
+    path: "/blog/seo-for-tradies-perth",
+    title: "SEO for Tradies in Perth: Get More Local Jobs From Google",
+    description:
+      "How Perth tradies can get more calls from Google: service areas, job photos, reviews and simple service pages. Plain steps, no lock-in tricks.",
+    canonical: `${SITE_ORIGIN}/blog/seo-for-tradies-perth`,
+    ogImage: `${SITE_ORIGIN}/assets/og/og-tradies-seo.jpg`,
+    ogType: "article",
+    lastmod: "2026-12-14",
+    jsonLd: [
+      makeBlogPostingJsonLd({
+        headline: "SEO for Tradies in Perth: How to Get More Local Jobs From Google",
+        description:
+          "How Perth tradies can get more calls from Google: service areas, job photos, reviews and simple service pages. Plain steps, no lock-in tricks.",
+        canonical: `${SITE_ORIGIN}/blog/seo-for-tradies-perth`,
+        image: `${SITE_ORIGIN}/assets/og/og-tradies-seo.jpg`,
+        datePublished: "2026-12-14",
+        inLanguage: "en-AU",
+      }),
+      makeFaqPageJsonLd(TRADIES_SEO_FAQ),
+    ],
+  },
   "/blog/is-google-business-profile-free": {
     path: "/blog/is-google-business-profile-free",
     title: "Is Google Business Profile Free? Real Costs in Australia",
@@ -838,6 +862,7 @@ const BLOG_ARTICLE_PATHS = new Set([
   "/blog/facebook-ads-small-business",
   "/blog/google-business-profile-suspended",
   "/blog/is-google-business-profile-free",
+  "/blog/seo-for-tradies-perth",
   "/case-studies/west-road-farm",
   "/privacy",
   "/terms",
@@ -1207,6 +1232,10 @@ export default function App({ initialPath }: { initialPath?: string }) {
       ) : currentPath === "/blog/google-business-profile-suspended" ? (
         <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
           <GbpSuspendedArticle />
+        </main>
+      ) : currentPath === "/blog/seo-for-tradies-perth" ? (
+        <main style={{ width: "100%", position: "relative", zIndex: 1 }}>
+          <TradiesSeoArticle />
         </main>
       ) : currentPath === "/blog/is-google-business-profile-free" ? (
         <main style={{ width: "100%", position: "relative", zIndex: 1 }}>

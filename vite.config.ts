@@ -39,6 +39,7 @@ const VALID_ROUTES = new Set([
   '/google-business-profile-reinstatement',
   '/blog',
   '/blog/is-google-business-profile-free',
+  '/blog/seo-for-tradies-perth',
 ]);
 
 function devSsrPrerender(): Plugin {

@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 import { GBP_FREE_FAQ } from "./gbpFreeFaq";
 
-const ARTICLE_CSS = `
+export const ARTICLE_CSS = `
 .rwart {
   --rw-bone: #EEEEE8;
   --rw-ink: #0D0E10;

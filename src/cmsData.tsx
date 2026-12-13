@@ -49,6 +49,30 @@ export interface CmsRowData {
 export const CMS_ROWS: CmsRowData[] = [
   {
     "rw-row": "posts",
+    "slug": "seo-for-tradies-perth",
+    "f1": "SEO for tradies in Perth: how to get more local jobs from Google",
+    "f2": "Local SEO",
+    "f3": "Dec 14, 2026",
+    "f4": "6 min",
+    "f5": "Service areas, job photos, honest reviews and simple service pages. Plain steps for Perth tradies, no lock-in tricks.",
+    "f6": "Most tradie jobs start with someone typing a job and a suburb into Google. SEO for tradies means making it easy for Google to see what jobs you do and which suburbs you cover, then giving people a reason to call you first.",
+    "f7": "",
+    "f8": "",
+    "f9": "",
+    "f10": "",
+    "f11": "",
+    "f12": "",
+    "f13": "",
+    "f14": "",
+    "f15": "",
+    "f16": "",
+    "n1": "1",
+    "n2": "0",
+    "img": "/assets/blog-tradies-seo.webp",
+    "img2": ""
+  },
+  {
+    "rw-row": "posts",
     "slug": "is-google-business-profile-free",
     "f1": "Is Google Business Profile free? What it really costs in Australia",
     "f2": "Google profile",
@@ -66,7 +90,7 @@ export const CMS_ROWS: CmsRowData[] = [
     "f14": "",
     "f15": "",
     "f16": "",
-    "n1": "1",
+    "n1": "2",
     "n2": "0",
     "img": "/assets/blog-gbp-free.webp",
     "img2": ""
@@ -90,7 +114,7 @@ export const CMS_ROWS: CmsRowData[] = [
     "f14": "",
     "f15": "",
     "f16": "",
-    "n1": "3",
+    "n1": "4",
     "n2": "0",
     "img": "/assets/urlaubstracker-ZXgGLpUF8cg-unsplash.jpg",
     "img2": ""
@@ -114,7 +138,7 @@ export const CMS_ROWS: CmsRowData[] = [
     "f14": "",
     "f15": "",
     "f16": "",
-    "n1": "4",
+    "n1": "5",
     "n2": "0",
     "img": "https://framerusercontent.com/images/87wKn5rFSjsCMUA9My0OUYJ4dM.webp?width=2000&height=1116",
     "img2": ""
@@ -138,7 +162,7 @@ export const CMS_ROWS: CmsRowData[] = [
     "f14": "",
     "f15": "",
     "f16": "",
-    "n1": "2",
+    "n1": "3",
     "n2": "0",
     "img": "/assets/blog-gbp-suspended.webp",
     "img2": ""

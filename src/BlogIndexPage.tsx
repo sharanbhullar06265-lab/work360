@@ -345,6 +345,17 @@ type BlogPost = {
 // Newest first. Add every new blog or case study to the top of this list.
 export const BLOG_POSTS: BlogPost[] = [
   {
+    href: "/blog/seo-for-tradies-perth",
+    kicker: "Local SEO",
+    date: "Dec 14, 2026",
+    read: "6 min read",
+    title: "SEO for tradies in Perth: how to get more local jobs from Google",
+    excerpt:
+      "Service areas, job photos, honest reviews and simple service pages. Plain steps for Perth tradies, no lock-in tricks.",
+    img: "/assets/blog-tradies-seo-640w.webp",
+    alt: "SEO for tradies in Perth: how to get more local jobs from Google",
+  },
+  {
     href: "/blog/is-google-business-profile-free",
     kicker: "Google profile",
     date: "Dec 11, 2026",
