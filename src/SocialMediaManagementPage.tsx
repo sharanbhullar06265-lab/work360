@@ -174,6 +174,16 @@ export default function SocialMediaManagementPage() {
             West Road Farm, a farm stall in Western Australia: Facebook followers went from 220 when we started in August 2026 to 1,576. In 28 days the page reached 390,000 views, and once got 34 new followers in 1 hour.
           </p>
 
+          <h2 id="what-do-clients-say">What do clients say about our social media management?</h2>
+          <div className="rwart-short">
+            <p>
+              "Really happy with the social media management from Work360Agency. Our farm stall's Facebook and Instagram pages look much better now, and more Swan Valley locals are finding us on Google too. Sharanpreet is friendly and quick to reply. Thanks mate!"
+            </p>
+            <p>
+              Khehra, West Road Farm, Swan Valley WA (Facebook recommendation). Read the <a href="/case-studies/west-road-farm">West Road Farm case study</a>.
+            </p>
+          </div>
+
           <h2 id="how-we-work">How we work</h2>
           <ol>
             <li>Free audit</li>
